@@ -1,6 +1,6 @@
 # Ziyang Luo's Personal Website
 
-This is my personal academic website built with pure HTML and CSS. The website features:
+This is my personal academic website built with plain HTML, CSS and a little vanilla JavaScript. The website features:
 
 - A clean and professional design
 - Responsive layout that works on all devices
@@ -18,13 +18,14 @@ This is my personal academic website built with pure HTML and CSS. The website f
 ├── research.html   # Research page with publications
 ├── contact.html    # Contact information
 ├── styles.css      # Global styles
-└── images/         # Images directory
+├── favicon.ico     # Site icon
+└── images/         # Profile photo and logos
 ```
 
 ## Features
 
-- Pure HTML and CSS implementation
-- No JavaScript dependencies
+- Plain HTML and CSS, with a small inline script for the dark-mode toggle and mobile menu
+- No frameworks, build step or external JavaScript dependencies
 - Fast loading and simple maintenance
 - Academic-focused design
 - Mobile-friendly layout
