@@ -11,6 +11,9 @@ Google Scholar source:
     GitHub-hosted runners, so this often fails; the run then keeps the previous
     citation data and only updates stars.
 
+Runs at most once per UTC day: if today's Scholar data and stars were already
+fetched successfully, the run does nothing (set FORCE=true to override).
+
 The workflow restores the previous gs_data.json first, so if one source fails,
 the other is still updated and the failed one keeps its last good values.
 The homepage (home.js) reads this file from the google-scholar-stats branch.
@@ -117,6 +120,10 @@ def fetch_scholar_direct():
     }
 
 
+class _AlreadyFetched(Exception):
+    pass
+
+
 def fetch_scholar():
     api_key = os.environ.get("SERPAPI_KEY", "").strip()
     if api_key:
@@ -157,14 +164,32 @@ def set_output(key, value):
             f.write(f"{key}={value}\n")
 
 
+def fetched_today(timestamp):
+    return bool(timestamp) and timestamp[:10] == now()[:10]
+
+
 def main():
     data = load_previous()
+    force = os.environ.get("FORCE", "").strip().lower() == "true"
+
+    scholar_done = fetched_today(data.get("updated")) and not force
+    stars_done = fetched_today(data.get("stars_updated")) and not force
+    if scholar_done and stars_done:
+        print("Already updated today (UTC); skipping. Run with force to override.")
+        set_output("scholar_status", "skipped")
+        set_output("changed", "false")
+        return
 
     has_key = bool(os.environ.get("SERPAPI_KEY", "").strip())
     scholar_ok = False
     try:
+        if scholar_done:
+            print("Google Scholar already fetched today (UTC); not calling it again.")
+            raise _AlreadyFetched()
         data.update(fetch_scholar())
         scholar_ok = True
+    except _AlreadyFetched:
+        pass
     except Exception as err:
         print(f"Google Scholar fetch failed: {err}", file=sys.stderr)
         if has_key:
@@ -174,24 +199,33 @@ def main():
                   "Citations kept their previous values; GitHub stars were still updated.")
 
     repos = repos_on_homepage()
-    stars = fetch_stars(repos)
+    stars = {} if stars_done else fetch_stars(repos)
     if stars:
         merged = {r: n for r, n in data.get("stars", {}).items() if r in repos}
         merged.update(stars)
         data["stars"] = merged
         data["stars_updated"] = now()
 
-    set_output("scholar_status", "ok" if scholar_ok else ("error" if has_key else "blocked"))
+    if scholar_done:
+        status = "skipped"
+    else:
+        status = "ok" if scholar_ok else ("error" if has_key else "blocked")
+    set_output("scholar_status", status)
 
     if not scholar_ok and not stars:
+        set_output("changed", "false")
+        if scholar_done or stars_done:
+            print("Nothing new to fetch today; keeping the previous data.")
+            return
         sys.exit("Nothing could be fetched; keeping the previous data.")
+    set_output("changed", "true")
 
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
     print(
-        f"Scholar: {'updated' if scholar_ok else 'kept previous'} "
+        f"Scholar: {'updated' if scholar_ok else ('already updated today' if scholar_done else 'kept previous')} "
         f"(citations {data.get('citedby', 'n/a')}, h-index {data.get('hindex', 'n/a')}); "
         f"stars updated for {len(stars)}/{len(repos)} repos."
     )
