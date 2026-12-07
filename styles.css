@@ -1580,3 +1580,6 @@ html {
     outline: 2px solid var(--primary-color);
     outline-offset: 3px;
 }
+
+/* Keep the off-canvas mobile menu from making the page scroll sideways */
+html { overflow-x: hidden; }
