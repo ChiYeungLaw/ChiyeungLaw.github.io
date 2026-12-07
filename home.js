@@ -5,6 +5,20 @@
 //   GitHub Action refreshes daily on the google-scholar-stats branch.
 // Every number has a fallback already written in the HTML, so the page still
 // reads correctly if either source is unavailable.
+// News: show the latest few updates, with a button to expand the rest.
+(function () {
+    const timeline = document.getElementById('news-timeline');
+    const toggle = document.getElementById('news-toggle');
+    if (!timeline || !toggle) return;
+    const total = Number(toggle.dataset.total);
+    if (total <= 4) { timeline.classList.remove('collapsed'); toggle.hidden = true; return; }
+    toggle.addEventListener('click', () => {
+        const collapsed = timeline.classList.toggle('collapsed');
+        toggle.textContent = collapsed ? 'Show all ' + total + ' updates' : 'Show fewer';
+        toggle.setAttribute('aria-expanded', String(!collapsed));
+    });
+})();
+
 (function () {
     const SCHOLAR_JSON = 'https://raw.githubusercontent.com/ChiYeungLaw/ChiyeungLaw.github.io/google-scholar-stats/gs_data.json';
     const CACHE_MS = 6 * 60 * 60 * 1000;

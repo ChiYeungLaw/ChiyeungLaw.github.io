@@ -6,18 +6,38 @@
     <title>Ziyang Luo | Agentic LLMs &amp; RL for Coding Agents</title>
     <meta name="description" content="Ziyang Luo works on agentic LLMs and RL for coding agents at AWS Kiro. Creator of WizardCoder; first author of MCP-Universe; StateAct, SFR-CUA, GTA1 and ScreenSpot-Pro.">
     <meta name="keywords" content="Ziyang Luo, Kiro, Amazon, Coding Agents, Reinforcement Learning, Post-Training, Agentic RL, WizardCoder">
-    <meta property="og:title" content="Ziyang Luo | Agentic LLMs &amp; RL for Coding Agents">
-    <meta property="og:description" content="Agentic LLMs and RL for coding agents at AWS Kiro. Creator of WizardCoder; MCP-Universe; computer-use agents.">
+    <link rel="canonical" href="https://chiyeunglaw.github.io/">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ziyang Luo">
+    <meta property="og:title" content="Ziyang Luo | Agentic LLMs &amp; RL for Coding Agents">
+    <meta property="og:description" content="Agentic LLMs and RL for coding agents at AWS Kiro. Creator of WizardCoder; MCP-Universe; StateAct and SFR-CUA.">
+    <meta property="og:url" content="https://chiyeunglaw.github.io/">
+    <meta property="og:image" content="https://chiyeunglaw.github.io/images/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ziyang Luo, Applied Scientist II at AWS Kiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@ChiYeung_Law">
+    <meta name="twitter:creator" content="@ChiYeung_Law">
+    <meta name="twitter:title" content="Ziyang Luo | Agentic LLMs &amp; RL for Coding Agents">
+    <meta name="twitter:description" content="Agentic LLMs and RL for coding agents at AWS Kiro. Creator of WizardCoder; MCP-Universe; StateAct and SFR-CUA.">
+    <meta name="twitter:image" content="https://chiyeunglaw.github.io/images/og-card.jpg">
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Person", "name": "Ziyang Luo", "url": "https://chiyeunglaw.github.io/", "image": "https://chiyeunglaw.github.io/images/me.jpg", "jobTitle": "Applied Scientist II", "worksFor": {"@type": "Organization", "name": "Amazon Web Services"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Hong Kong Baptist University"}, {"@type": "CollegeOrUniversity", "name": "Uppsala University"}, {"@type": "CollegeOrUniversity", "name": "Sun Yat-sen University"}], "knowsAbout": ["Agentic LLMs", "Reinforcement learning", "Coding agents", "Computer-use agents", "Model Context Protocol", "Code LLMs"], "sameAs": ["https://scholar.google.com/citations?user=VI8NeJEAAAAJ", "https://github.com/ChiYeungLaw", "https://x.com/ChiYeung_Law", "https://www.linkedin.com/in/ziyang-luo-681a17192/"]}
+    </script>
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="home.css">
     <link rel="icon" type="image/jpeg" href="images/me.jpg">
     <script>
         // 立即设置主题，防止页面闪烁
         (function() {
-            const savedTheme = localStorage.getItem('theme');
+            // Follow the system setting unless the visitor picked a theme with the toggle.
+            let savedTheme = null;
+            try { savedTheme = localStorage.getItem('theme-choice'); } catch (e) {}
             const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            const theme = savedTheme || 'dark';
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
             document.documentElement.setAttribute('data-theme', theme);
         })();
     </script>
@@ -294,38 +314,38 @@
 
                     <section class="latest-news">
                         <h2>Latest News</h2>
-                        <div class="news-timeline">
+                        <div class="news-timeline collapsed" id="news-timeline">
                             <div class="timeline-item">
                                 <div class="timeline-date">Aug 2026</div>
                                 <div class="timeline-content">
-                                    <p>Joined <strong>Amazon / Kiro</strong> to work on reinforcement learning and post-training for coding agents.</p>
+                                    <p><span class="news-tag career">career</span>Joined <strong>Amazon / Kiro</strong> to work on reinforcement learning and post-training for coding agents.</p>
                                 </div>
                             </div>
                             <div class="timeline-item">
                                 <div class="timeline-date">Jan 2026</div>
                                 <div class="timeline-content">
-                                    <p>2 papers are accepted by <strong>ICLR 2026</strong>.</p>
+                                    <p><span class="news-tag paper">paper</span>2 papers are accepted by <strong>ICLR 2026</strong>.</p>
                                 </div>
                             </div>
                             <div class="timeline-item">
                                 <div class="timeline-date">Dec 2025</div>
                                 <div class="timeline-content">
-                                    <p>Invited to serve as an SAC (Code Models Track) for <strong>ACL 2026</strong>.</p>
-                                    <p>Invited as an Industry Day speaker for <strong>ACM MM Asia 2025</strong>.</p>
+                                    <p><span class="news-tag service">service</span>Invited to serve as an SAC (Code Models Track) for <strong>ACL 2026</strong>.</p>
+                                    <p><span class="news-tag talk">talk</span>Invited as an Industry Day speaker for <strong>ACM MM Asia 2025</strong>.</p>
                                 </div>
                             </div>
                             <div class="timeline-item">
                                 <div class="timeline-date">May 2025</div>
                                 <div class="timeline-content">
-                                    <p>Invited to serve as an SAC for <strong>EMNLP 2025</strong> and AC for <strong>NeurIPS 2025</strong>.</p>
-                                    <p>4 papers accepted by <strong>ACL 2025</strong> (2 main, 2 findings).</p>
+                                    <p><span class="news-tag service">service</span>Invited to serve as an SAC for <strong>EMNLP 2025</strong> and AC for <strong>NeurIPS 2025</strong>.</p>
+                                    <p><span class="news-tag paper">paper</span>4 papers accepted by <strong>ACL 2025</strong> (2 main, 2 findings).</p>
                                 </div>
                             </div>
                             <div class="timeline-item">
                                 <div class="timeline-date">Mar 2025</div>
                                 <div class="timeline-content">
                                     <p>
-                                        <a href="https://videoautoarena.github.io/" target="_blank" rel="noopener noreferrer">VideoAutoArena</a>
+                                        <span class="news-tag paper">paper</span><a href="https://videoautoarena.github.io/" target="_blank" rel="noopener noreferrer">VideoAutoArena</a>
                                         is accepted by <strong>CVPR 2025</strong>.
                                     </p>
                                 </div>
@@ -334,13 +354,40 @@
                                 <div class="timeline-date">Jan 2025</div>
                                 <div class="timeline-content">
                                     <p>
-                                        Released popular GUI grounding benchmark
+                                        <span class="news-tag release">release</span>Released popular GUI grounding benchmark
                                         <a href="https://gui-agent.github.io/grounding-leaderboard/" target="_blank" rel="noopener noreferrer">ScreenSpot-Pro</a>
                                         (<strong>ACM Multimedia 2025</strong>).
                                     </p>
                                 </div>
                             </div>
                         </div>
+                        <button type="button" class="news-toggle" id="news-toggle" aria-expanded="false" data-total="6">Show all 6 updates</button>
+                    </section>
+
+                    <section class="about-me service-card" id="service">
+                        <h2>Service &amp; Talks</h2>
+                        <dl class="service-list">
+                            <div class="service-row">
+                                <dt>Senior Area Chair</dt>
+                                <dd><b>ACL</b> 2026 &middot; <b>EMNLP</b> 2025, 2026 <span class="service-note">Code Models track</span></dd>
+                            </div>
+                            <div class="service-row">
+                                <dt>Area Chair</dt>
+                                <dd><b>NeurIPS</b> 2025, 2026</dd>
+                            </div>
+                            <div class="service-row">
+                                <dt>Senior PC</dt>
+                                <dd><b>AAAI</b> 2027</dd>
+                            </div>
+                            <div class="service-row">
+                                <dt>Invited Talk</dt>
+                                <dd>Industry Day Speaker, <b>ACM Multimedia Asia</b> 2025</dd>
+                            </div>
+                            <div class="service-row">
+                                <dt>Reviewer</dt>
+                                <dd>ICLR, ICML, CVPR, ICCV, ECCV, ACL, EMNLP, AAAI, COLM, ACM MM <span class="service-note">2022&ndash;2026</span></dd>
+                            </div>
+                        </dl>
                     </section>
                 </div>
             </div>
@@ -359,21 +406,25 @@
         const backToTop = document.getElementById('back-to-top');
         const html = document.documentElement;
 
-        const getPreferredTheme = () => {
-            const saved = localStorage.getItem('theme');
-            return saved || 'dark';
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+        const getSavedTheme = () => {
+            try { return localStorage.getItem('theme-choice'); } catch (e) { return null; }
         };
 
-        const setTheme = (theme) => {
-            html.setAttribute('data-theme', theme);
-            localStorage.setItem('theme', theme);
-        };
+        const applyTheme = (theme) => html.setAttribute('data-theme', theme);
 
-        setTheme(getPreferredTheme());
+        applyTheme(getSavedTheme() || (systemDark.matches ? 'dark' : 'light'));
+
+        // Follow system changes until the visitor picks a theme themselves.
+        systemDark.addEventListener('change', (e) => {
+            if (!getSavedTheme()) applyTheme(e.matches ? 'dark' : 'light');
+        });
 
         themeToggle.addEventListener('click', () => {
-            const current = html.getAttribute('data-theme');
-            setTheme(current === 'dark' ? 'light' : 'dark');
+            const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            applyTheme(next);
+            try { localStorage.setItem('theme-choice', next); } catch (e) {}
         });
 
         hamburger.addEventListener('click', () => {

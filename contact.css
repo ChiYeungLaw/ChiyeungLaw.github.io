@@ -1,0 +1,128 @@
+/* Contact page, layered on styles.css and pubs.css (header, mono font). */
+
+.contact-lead {
+    margin-top: 1rem;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--text-color);
+    max-width: 40rem;
+}
+
+.contact-sub {
+    margin-top: 2.4rem;
+    margin-bottom: 0.9rem;
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted-color);
+}
+
+.cc-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.8rem;
+}
+
+@media (max-width: 640px) {
+    .cc-grid { grid-template-columns: 1fr; }
+}
+
+.cc-card {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    background: var(--card-bg);
+    color: var(--text-color);
+    min-width: 0;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cc-card:hover {
+    border-color: color-mix(in srgb, var(--primary-color) 55%, var(--border-color));
+}
+
+a.cc-card:hover {
+    color: var(--text-color);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+}
+
+.cc-icon {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: var(--primary-color);
+}
+
+.cc-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+}
+
+.cc-label {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted-color);
+}
+
+.cc-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-color);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+a.cc-value:hover { color: var(--primary-color); }
+
+.cc-value b { font-weight: 700; }
+
+.cc-arrow {
+    font-size: 1.05rem;
+    color: var(--muted-color);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+a.cc-card:hover .cc-arrow {
+    color: var(--primary-color);
+    transform: translate(2px, -2px);
+}
+
+.cc-copy {
+    flex-shrink: 0;
+    font: inherit;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+    background: none;
+    color: var(--muted-color);
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.cc-copy:hover {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.cc-copy.done {
+    color: #067647;
+    border-color: rgba(6, 118, 71, 0.35);
+}
+
+[data-theme="dark"] .cc-copy.done {
+    color: #4ade80;
+    border-color: rgba(74, 222, 128, 0.35);
+}

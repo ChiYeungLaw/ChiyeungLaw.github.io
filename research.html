@@ -4,15 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Publications | Ziyang Luo</title>
-    <meta name="description" content="Selected publications and open-source projects by Ziyang Luo.">
+    <meta name="description" content="Publications by Ziyang Luo on agentic LLMs, code LLMs, computer-use agents and multimodal models, including WizardCoder, MCP-Universe, GTA1 and ScreenSpot-Pro.">
+    <link rel="canonical" href="https://chiyeunglaw.github.io/research.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ziyang Luo">
+    <meta property="og:title" content="Publications | Ziyang Luo">
+    <meta property="og:description" content="Publications by Ziyang Luo on agentic LLMs, code LLMs, computer-use agents and multimodal models, including WizardCoder, MCP-Universe, GTA1 and ScreenSpot-Pro.">
+    <meta property="og:url" content="https://chiyeunglaw.github.io/research.html">
+    <meta property="og:image" content="https://chiyeunglaw.github.io/images/og-card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ziyang Luo, Applied Scientist II at AWS Kiro">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@ChiYeung_Law">
+    <meta name="twitter:creator" content="@ChiYeung_Law">
+    <meta name="twitter:title" content="Publications | Ziyang Luo">
+    <meta name="twitter:description" content="Publications by Ziyang Luo on agentic LLMs, code LLMs, computer-use agents and multimodal models, including WizardCoder, MCP-Universe, GTA1 and ScreenSpot-Pro.">
+    <meta name="twitter:image" content="https://chiyeunglaw.github.io/images/og-card.jpg">
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="pubs.css">
     <link rel="icon" type="image/jpeg" href="images/me.jpg">
     <script>
         // 立即设置主题，防止页面闪烁
         (function() {
-            const savedTheme = localStorage.getItem('theme');
+            // Follow the system setting unless the visitor picked a theme with the toggle.
+            let savedTheme = null;
+            try { savedTheme = localStorage.getItem('theme-choice'); } catch (e) {}
             const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            const theme = savedTheme || 'dark';
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
             document.documentElement.setAttribute('data-theme', theme);
         })();
     </script>
@@ -51,435 +72,454 @@
         </svg>
     </button>
 
-    <main class="main-content">
-        <div class="container">
-            <!-- <h1 class="page-title">Publications</h1> -->
-            <div class="research-content">
-                <section class="research-section">
-                    <h2>Selected Publications (* equal contribution)</h2>
-                    <div class="publications-list">
-                        <div class="year-section">
-                            <h3>2027</h3>
-                            
-                            <div class="publication-item">
-                                <h4>MemeAegis: Agentic Reasoning over Harmful Associations for Controllable Meme Detoxification</h4>
-                                <p class="venue">AAAI 2027</p>
-                                <p class="authors">Gailun Zeng, Hongzhan Lin, Ziyang Luo, Mong-Li Lee, Wynne Hsu</p>
-                            </div>
-                        </div>
+    <main class="main-content pubs-main">
+        <div class="pubs-page">
+            <header class="pubs-head">
+                <h1>Publications</h1>
+                <a class="pubs-scholar" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar &#8599;</a>
+            </header>
+            <p class="pubs-stats"><b data-gs="citedby" data-fallback="5047">5,047</b> citations <span>&middot;</span> h-index <b data-gs="hindex" data-fallback="26">26</b> <span>&middot;</span> 42 papers listed</p>
 
-                        <div class="year-section">
-                            <h3>2026</h3>
-                            
-                            <div class="publication-item">
-                                <h4>EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty</h4>
-                                <p class="venue">ICLR 2026</p>
-                                <p class="authors">Yuchen Tian, Ruiyuan Huang, Xuanwu Wang, Jing Ma, Zengfeng Huang, Ziyang Luo, Hongzhan Lin, Da Zheng, Lun Du</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2510.00732" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>GTA1: GUI Test-time Scaling Agent</h4>
-                                <p class="venue">ICLR 2026</p>
-                                <p class="authors">Yan Yang, Dongxu Li, Yutong Dai, Yuhao Yang, Ziyang Luo, Zirui Zhao, Zhiyuan Hu, JUNZHE HUANG, Amrita Saha, Zeyuan Chen, Ran Xu, Liyuan Pan, Caiming Xiong, Junnan Li</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2507.05791" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs</h4>
-                                <p class="venue">ACL 2026</p>
-                                <p class="authors">Shidong Cao, Hongzhan Lin, Yuxuan Gu, Ziyang Luo, Jing Ma </p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2601.03559" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms</h4>
-                                <p class="venue">ACL 2026, ICLR 2026 Workshop MemAgents</p>
-                                <p class="authors">Jinghao Luo, Yuchen Tian, Chuxue Cao, Ziyang Luo, Hongzhan Lin, Kaixin Li, Chuyi Kong, Ruichao Yang, Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://openreview.net/forum?id=l9Ly41xxPb" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Dialectical Structured Reasoning for Explainable Multimodal Fake News Detection</h4>
-                                <p class="venue">ACL 2026</p>
-                                <p class="authors">Ruichao Yang, Yufan Bian, Wei Gao, Bo-Wen Zhang, Jing Ma, Hongzhan Lin, Ziyang Luo, Xiaobin Zhu, Xu-Cheng Yin</p>
-                                <div class="links">
-                                    <a href="" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <h3>2025</h3>
-                            <div class="publication-item">
-                                <h4>MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models</h4>
-                                <p class="venue">EMNLP 2025</p>
-                                <p class="authors">Zixin Chen, Hongzhan Lin, Kaixin Li, Ziyang Luo, Yayue Deng, Jing Ma</p>
-                                <div class="links">
-                                    <a href="" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique</h4>
-                                <p class="venue">EMNLP 2025</p>
-                                <p class="authors">Gailun Zeng, Ziyang Luo, Hongzhan Lin, Yuchen Tian, Kaixin Li, Ziyang Gong, Jianxiong Guo, Jing Ma</p>
-                                <div class="links">
-                                    <a href="" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Aria-UI: Visual Grounding for GUI Instructions</h4>
-                                <p class="venue">ACL 2025</p>
-                                <p class="authors">Yuhao Yang, Yue Wang, Dongxu Li, Ziyang Luo, Bei Chen, Chao Huang, and Junnan Li</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2412.16256" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models</h4>
-                                <p class="venue">ACL 2025</p>
-                                <p class="authors">Ziyang Luo, Kaixin Li, Hongzhan Lin, Yuchen Tian, Mohan Kankanhalli, and Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2025.acl-long.14/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Meme Harmfulness</h4>
-                                <p class="venue">ACL 2025</p>
-                                <p class="authors">Zixin Chen, Hongzhan Lin, Kaixin Li, Ziyang Luo, Zhen Ye, Guang Chen, Zhiyong Huang, Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/pdf/2507.01702" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>SHARP: Unlocking Interactive Hallucination via Stance Transfer in Role-Playing Agents</h4>
-                                <p class="venue">ACL 2025</p>
-                                <p class="authors">Chuyi Kong, Ziyang Luo, Hongzhan Lin, Zhiyuan Fan, Yaxin Fan, Yuxi SUN, Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/pdf/2411.07965" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>VideoAutoArena: An Automated Arena for Evaluating Large Multimodal Models in Video Analysis through User Simulation</h4>
-                                <p class="venue">CVPR 2025</p>
-                                <p class="authors">Ziyang Luo, Haoning Wu, Dongxu Li, Jing Ma, Mohan Kankanhalli, and Junnan Li</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/pdf/2411.13281" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://videoautoarena.github.io/" target="_blank" rel="noopener noreferrer">Project Page</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use</h4>
-                                <p class="venue">ACM Multimedia 2025</p>
-                                <p class="venue">ICLR 2025 Workshop</p>
-                                <p class="authors">Kaixin Li, Ziyang Meng, Hongzhan Lin, Ziyang Luo, Yuchen Tian, Jing Ma, Zhiyong Huang and Tat-Seng Chua</p>
-                                <div class="links">
-                                    <a href="https://likaixin2000.github.io/papers/ScreenSpot_Pro.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://gui-agent.github.io/grounding-leaderboard/" target="_blank" rel="noopener noreferrer">Project Page</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>ScratchEval: Are GPT-4o Smarter than My Child? Evaluating Large Multimodal Models with Visual Programming Challenges</h4>
-                                <p class="venue">NAACL 2025</p>
-                                <p class="authors">Rao Fu, Ziyang Luo, Hongzhan Lin, Zhen Ye, Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2411.18932" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/HKBUNLP/ScratchEval" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>CodeHalu: Code Hallucinations in LLMs Driven by Execution-based Verification</h4>
-                                <p class="venue">AAAI 2025</p>
-                                <p class="authors">Yuchen Tian, Weixiang Yan, Qian Yang, Xuandong Zhao, Qian Chen, Wen Wang, Ziyang Luo, Lei Ma, Dawn Song</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2405.00253" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/yuchen814/CodeHalu" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>CodeJudge-Eval: Can Large Language Models be Good Judges in Code Understanding?</h4>
-                                <p class="venue">COLING 2025</p>
-                                <p class="authors">Yuwei Zhao*, Ziyang Luo*, Yuchen Tian, Hongzhan Lin, Weixiang Yan, Annan Li, and Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2408.10718" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://huggingface.co/datasets/CodeResearch/CodeJudge-Eval" target="_blank" rel="noopener noreferrer">Data</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>EXPLAINHM++: Explainable Harmful Meme Detection with Retrieval-Augmented Debate between Large Multimodal Models</h4>
-                                <p class="venue">The IEEE Transactions on Knowledge and Data Engineering (TKDE)</p>
-                                <p class="authors">Hongzhan Lin, Wei Gao, Jing Ma, Yang Deng, Ziyang Luo, Bo Wang, Ruichao Yang, Tat-Seng Chua</p>
-                                <div class="links">
-                                    <a href="" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            
-                            <div class="publication-item">
-                                <h4>GOAT-Bench: Safety Insights to Large Multimodal Models through Meme-Based Social Abuse</h4>
-                                <p class="venue">ACM Transactions on Intelligent Systems and Technology (TIST)</p>
-                                <p class="authors">Hongzhan Lin*, Ziyang Luo*, Bo Wang, Ruichao Yang, and Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2401.01523" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://goatlmm.github.io/" target="_blank" rel="noopener noreferrer">Data</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>RepreGuard: Detecting LLM-Generated Text by Revealing Hidden Representation Patterns</h4>
-                                <p class="venue">Transactions of the Association for Computational Linguistics (TACL)</p>
-                                <p class="authors">Xin Chen, Junchao Wu, Shu Yang, Runzhe Zhan, Zeyu Wu, Ziyang Luo, Di Wang, Min Yang, Lidia S. Chao, Derek F. Wong</p>
-                                <div class="links">
-                                    <a href="" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models</h4>
-                                <p class="venue">ICLR 2025 Workshop</p>
-                                <p class="authors">Shengkang Wang*, Hongzhan Lin*, Ziyang Luo*, Zhen Ye, Guang Chen, and Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/pdf/2406.11288" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/wskbest/MFC-Bench" target="_blank" rel="noopener noreferrer">Data</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="year-section">
-                            <h3>2024</h3>
-                            <div class="publication-item">
-                                <h4>WizardCoder: Empowering Code Large Language Models with Evol-Instruct</h4>
-                                <p class="venue">ICLR 2024</p>
-                                <p class="authors">Ziyang Luo, Can Xu, Pu Zhao, Qingfeng Sun, Xiubo Geng, Wenxiang Hu, Chongyang Tao, Jing Ma, Qingwei Lin, and Daxin Jiang</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2306.08568" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://huggingface.co/WizardLM/WizardCoder-15B-V1.0" target="_blank" rel="noopener noreferrer">Model</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation</h4>
-                                <p class="venue">EMNLP 2024</p>
-                                <p class="authors">Ziyang Luo, Xin Li, Hongzhan Lin, Jing Ma, and Lidong Bing</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2410.00558" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Towards Low-Resource Harmful Meme Detection with LMM Agents</h4>
-                                <p class="venue">EMNLP 2024</p>
-                                <p class="authors">Jianzhao Huang, Hongzhan Lin, Ziyan Liu, Ziyang Luo, Guang Chen, and Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2024.emnlp-main.136/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>MMCode: Evaluating Multi-Modal Code Large Language Models with Visually Rich Programming Problems</h4>
-                                <p class="venue">EMNLP 2024</p>
-                                <p class="authors">Kaixin Li, Yuchen Tian, Qisheng Hu, Ziyang Luo, and Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/pdf/2404.09486.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://huggingface.co/datasets/likaixin/MMCode" target="_blank" rel="noopener noreferrer">Data</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models</h4>
-                                <p class="venue">ACL 2024</p>
-                                <p class="authors">Zixin Chen, Hongzhan Lin, Ziyang Luo, Mingfei Cheng, Jing Ma, and Guang Chen</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2405.00390" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/Lbotirx/CofiPara" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Towards Explainable Harmful Meme Detection through Multimodal Debate between Large Language Models</h4>
-                                <p class="venue">WWW 2024</p>
-                                <p class="authors">Hongzhan Lin, Ziyang Luo, Wei Gao, Jing Ma, Bo Wang, and Ruichao Yang</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2401.13298" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/HKBUNLP/ExplainHM-WWW2024" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="year-section">
-                            <h3>2023</h3>
-                            <div class="publication-item">
-                                <h4>LexLIP: Lexicon-Bottlenecked Language-Image Pre-Training for Large-Scale Image-Text Sparse Retrieval</h4>
-                                <p class="venue">ICCV 2023</p>
-                                <p class="authors">Ziyang Luo, Pu Zhao, Can Xu, Xiubo Geng, Tao Shen, Chongyang Tao, Jing Ma, Qingwei Lin, and Daxin Jiang</p>
-                                <div class="links">
-                                    <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Luo_LexLIP_Lexicon-Bottlenecked_Language-Image_Pre-Training_for_Large-Scale_Image-Text_Sparse_Retrieval_ICCV_2023_paper.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/ChiYeungLaw/LexLIP-ICCV23" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Beneath the Surface: Unveiling Harmful Memes with Multimodal Reasoning Distilled from Large Language Models</h4>
-                                <p class="venue">EMNLP 2023</p>
-                                <p class="authors">Hongzhan Lin*, Ziyang Luo*, Jing Ma, and Long Chen</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2023.findings-emnlp.611/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                    <a href="https://github.com/HKBUNLP/Mr.Harm-EMNLP2023" target="_blank" rel="noopener noreferrer">Code</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Zero-Shot Rumor Detection with Propagation Structure via Prompt Learning</h4>
-                                <p class="venue">AAAI 2023</p>
-                                <p class="authors">Hongzhan Lin, Pengyao Yi, Jing Ma, Haiyun Jiang, Ziyang Luo, Shuming Shi, Ruifang Liu</p>
-                                <div class="links">
-                                    <a href="https://arxiv.org/abs/2212.01117" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="year-section">
-                            <h3>2022</h3>
-                            <div class="publication-item">
-                                <h4>A Coarse-to-fine Cascaded Evidence-Distillation Neural Network for Explainable Fake News Detection</h4>
-                                <p class="venue">COLING 2022</p>
-                                <p class="authors">Zhiwei Yang, Jing Ma, Hechang Chen, Hongzhan Lin, Ziyang Luo, Yi Chang</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2022.coling-1.230/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Conditioned Masked Language and Image Modeling for Image-Text Dense Retrieval</h4>
-                                <p class="venue">EMNLP 2022</p>
-                                <p class="authors">Ziyang Luo, Yadong Xi, Rongsheng Zhang, Gongzheng Li, Zeng Zhao, and Jing Ma</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2022.findings-emnlp.10/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>DecBERT: Enhancing the Language Understanding of BERT with Causal Attention Masks</h4>
-                                <p class="venue">NAACL 2022</p>
-                                <p class="authors">Ziyang Luo, Yadong Xi, Jing Ma, Zhiwei Yang, Xiaoxi Mao, Changjie Fan, Rongsheng Zhang</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2022.findings-naacl.89/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Easy and Efficient Transformer: Scalable Inference Solution for Large NLP Model</h4>
-                                <p class="venue">NAACL 2022</p>
-                                <p class="authors">Yadong Xi, Gongzheng Li, Jingzhen Ding, Duan Wang, Ziyang Luo, Rongsheng Zhang, Bai Liu, Changjie Fan, Xiaoxi Mao, Zeng Zhao</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2022.naacl-industry.8/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="year-section">
-                            <h3>2021</h3>
-                            <div class="publication-item">
-                                <h4>Positional Artefacts Propagate Through Masked Language Model Embeddings</h4>
-                                <p class="venue">ACL 2021</p>
-                                <p class="authors">Ziyang Luo, Artur Kulmizev, and Xiaoxi Mao</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2021.acl-long.413/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Smoothing with Fake Label</h4>
-                                <p class="venue">CIKM 2021</p>
-                                <p class="authors">Ziyang Luo, Yadong Xi, and Xiaoxi Mao</p>
-                                <div class="links">
-                                    <a href="/research/Fake_Label_CIKM.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Gender Bias Hidden Behind Chinese Word Embeddings: The Case of Chinese Adjectives</h4>
-                                <p class="venue">GeBNLP 2021</p>
-                                <p class="authors">Meichun Jiao, Ziyang Luo</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2021.gebnlp-1.2/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-
-                            <div class="publication-item">
-                                <h4>Have Attention Heads in BERT Learned Constituency Grammar?</h4>
-                                <p class="venue">EACL 2021 SRW</p>
-                                <p class="authors">Ziyang Luo</p>
-                                <div class="links">
-                                    <a href="https://aclanthology.org/2021.eacl-srw.2/" target="_blank" rel="noopener noreferrer">Paper</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="research-section">
-                    <h2>Selected Open-Source Projects</h2>
-                    <div class="publications-list">
-                        <div class="publication-item">
-                            <h4>VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs</h4>
-                            <p class="authors">VideoLLaMA Team@Alibaba</p>
-                            <div class="links">
-                                <a href="https://arxiv.org/pdf/2406.07476" target="_blank" rel="noopener noreferrer">Paper</a>
-                                <a href="https://github.com/DAMO-NLP-SG/VideoLLaMA2" target="_blank" rel="noopener noreferrer">Code</a>
-                            </div>
-                        </div>
-
-                        <div class="publication-item">
-                            <h4>WizardCoder: Empowering Code Large Language Models with Evol-Instruct</h4>
-                            <p class="authors">WizardLM Team@Microsoft</p>
-                            <div class="links">
-                                <a href="https://arxiv.org/abs/2306.08568" target="_blank" rel="noopener noreferrer">Paper</a>
-                                <a href="https://github.com/nlpxucan/WizardLM" target="_blank" rel="noopener noreferrer">Code</a>
-                            </div>
-                        </div>
-
-                        <div class="publication-item">
-                            <h4>AURORA-M: The First Open Source Multilingual Language Model Red-teamed according to the U.S. Executive Order</h4>
-                            <p class="authors">Aurora-M Open-Source Community</p>
-                            <div class="links">
-                                <a href="https://arxiv.org/pdf/2404.00399.pdf" target="_blank" rel="noopener noreferrer">Paper</a>
-                                <a href="https://huggingface.co/collections/aurora-m/aurora-m-models-65fdfdff62471e09812f5407" target="_blank" rel="noopener noreferrer">Models</a>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="research-section">
-                    <h2>Master Thesis</h2>
-                    <div class="publications-list">
-                        <div class="publication-item">
-                            <h4>Analyzing the Anisotropy Phenomenon in Transformer-based Masked Language Models</h4>
-                            <p class="authors">Supervised by <a href="https://scholar.google.nl/citations?hl=en&user=Cgg6_W0AAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener noreferrer">Artur Kulmizev</a>, Uppsala University, 2021</p>
-                            <div class="links">
-                                <a href="http://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1565827&dswid=61" target="_blank" rel="noopener noreferrer">Thesis</a>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+            <div class="pubs-controls">
+                <div class="seg" role="group" aria-label="Which papers">
+                    <button type="button" class="seg-btn active" data-view="selected">Selected</button>
+                    <button type="button" class="seg-btn" data-view="all">All 42</button>
+                </div>
+                <div class="topics" role="group" aria-label="Filter by topic">
+                    <button type="button" class="topic active" data-topic="all">All topics</button><button type="button" class="topic" data-topic="agents">Agents</button><button type="button" class="topic" data-topic="code">Code LLMs</button><button type="button" class="topic" data-topic="multimodal">Multimodal</button><button type="button" class="topic" data-topic="safety">Safety &amp; misinformation</button><button type="button" class="topic" data-topic="lm">Reasoning &amp; LMs</button>
+                </div>
             </div>
+            <div class="pubs-legend">
+                <span>* equal contribution</span>
+                <span class="pubs-count" id="pubs-count">12 of 42 papers</span>
+            </div>
+
+            <ol class="pub-list" id="pub-list">
+                    <li class="pub" data-topics="agents multimodal safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">AAAI</span><span class="pub-year">2027</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">MemeAegis: Agentic Reasoning over Harmful Associations for Controllable Meme Detoxification</h3>
+                            <p class="pub-authors">Gailun Zeng, Hongzhan Lin, <span class="me">Ziyang Luo</span>, Mong-Li Lee, Wynne Hsu</p>
+                            <p class="pub-venue">AAAI 2027</p>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="agents code" data-selected>
+                        <div class="pub-badge preprint"><span class="pub-venue-short">arXiv</span><span class="pub-year">2026</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">MCP-Universe RL: A Framework for Training MCP Tool-Use Agents via Reinforcement Learning</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Yan Yang, Xiangru Jian, Ziji Shi, Xiaoqiang Lin, Jun Hao Liew, Silvio Savarese, Junnan Li</p>
+                            <p class="pub-venue">arXiv preprint</p>
+                            <p class="pub-tldr">Scalable RL for multi-turn tool-use agents on veRL and slime: 2.8× rollout throughput; GRPO lifts SWE task success from 11% to 43% in 60 steps.</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites" hidden><b data-cite="mcp-universe rl"></b> citations</span><a href="https://arxiv.org/abs/2608.22167" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/SalesforceAIResearch/MCP-Universe" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="agents multimodal" data-selected>
+                        <div class="pub-badge preprint"><span class="pub-venue-short">arXiv</span><span class="pub-year">2026</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">StateAct: Program State, before Pixels, for Long-Horizon Computer-Use Agents</h3>
+                            <p class="pub-authors">Yan Yang, Xiangru Jian, <span class="me">Ziyang Luo</span>, Zirui Zhao, Yutong Dai, Ziji Shi, Hanshu Yan, Jun Hao Liew, Silvio Savarese, Junnan Li</p>
+                            <p class="pub-venue">arXiv preprint</p>
+                            <p class="pub-tldr">A code-first computer-use agent that acts on program state and calls a GUI subagent (SFR-CUA) only when it needs pixels: OSWorld 2.0 20.6% → 26.9% at about 9× lower cost.</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites" hidden><b data-cite="stateact"></b> citations</span><a href="https://arxiv.org/abs/2607.22798" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ICLR</span><span class="pub-year">2026</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty</h3>
+                            <p class="pub-authors">Yuchen Tian, Ruiyuan Huang, Xuanwu Wang, Jing Ma, Zengfeng Huang, <span class="me">Ziyang Luo</span>, Hongzhan Lin, Da Zheng, Lun Du</p>
+                            <p class="pub-venue">ICLR 2026</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/abs/2510.00732" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="agents multimodal" data-selected>
+                        <div class="pub-badge conf"><span class="pub-venue-short">ICLR</span><span class="pub-year">2026</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">GTA1: GUI Test-time Scaling Agent</h3>
+                            <p class="pub-authors">Yan Yang, Dongxu Li, Yutong Dai, Yuhao Yang, <span class="me">Ziyang Luo</span>, Zirui Zhao, Zhiyuan Hu, Junzhe Huang, Amrita Saha, Zeyuan Chen, Ran Xu, Liyuan Pan, Caiming Xiong, Junnan Li</p>
+                            <p class="pub-venue">ICLR 2026</p>
+                            <p class="pub-tldr">Test-time scaling for computer-use agents with an RL-trained grounding model; state of the art on OSWorld at release.</p>
+                            <div class="pub-foot"><span class="pub-hl">SOTA on OSWorld at release</span><span class="chip chip-cite pub-cites"><b data-cite="gui test-time scaling" data-fallback="144">144</b> citations</span><a href="https://arxiv.org/abs/2507.05791" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2026</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs</h3>
+                            <p class="pub-authors">Shidong Cao, Hongzhan Lin, Yuxuan Gu, <span class="me">Ziyang Luo</span>, Jing Ma</p>
+                            <p class="pub-venue">ACL 2026</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/abs/2601.03559" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="agents">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2026</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms</h3>
+                            <p class="pub-authors">Jinghao Luo, Yuchen Tian, Chuxue Cao, <span class="me">Ziyang Luo</span>, Hongzhan Lin, Kaixin Li, Chuyi Kong, Ruichao Yang, Jing Ma</p>
+                            <p class="pub-venue">ACL 2026, ICLR 2026 Workshop MemAgents</p>
+                            <div class="pub-foot"><a href="https://openreview.net/forum?id=l9Ly41xxPb" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2026</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Dialectical Structured Reasoning for Explainable Multimodal Fake News Detection</h3>
+                            <p class="pub-authors">Ruichao Yang, Yufan Bian, Wei Gao, Bo-Wen Zhang, Jing Ma, Hongzhan Lin, <span class="me">Ziyang Luo</span>, Xiaobin Zhu, Xu-Cheng Yin</p>
+                            <p class="pub-venue">ACL 2026</p>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="agents" data-selected>
+                        <div class="pub-badge preprint"><span class="pub-venue-short">arXiv</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Zhiqi Shen, Wenzhuo Yang, Zirui Zhao, Prathyusha Jwalapuram, Amrita Saha, Doyen Sahoo, Silvio Savarese, Caiming Xiong, Junnan Li</p>
+                            <p class="pub-venue">arXiv preprint</p>
+                            <p class="pub-tldr">231 long-horizon tasks on 11 real-world MCP servers with execution-based evaluation; even GPT-5 completes under half.</p>
+                            <div class="pub-foot"><a class="pub-hl" href="https://venturebeat.com/ai/mcp-universe-benchmark-shows-gpt-5-fails-more-than-half-of-real-world-orchestration-tasks" target="_blank" rel="noopener noreferrer">Featured in VentureBeat</a><span class="chip chip-cite pub-cites"><b data-cite="mcp-universe: benchmarking" data-fallback="145">145</b> citations</span><a href="https://arxiv.org/abs/2508.14704" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/SalesforceAIResearch/MCP-Universe" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><a href="https://mcp-universe.github.io/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Project</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm" data-selected>
+                        <div class="pub-badge preprint"><span class="pub-venue-short">arXiv</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Mercury: Ultra-Fast Language Models Based on Diffusion</h3>
+                            <p class="pub-authors">Inception Labs, Samar Khanna, Siddhant Kharbanda, Shufan Li, Harshit Varma, Eric Wang, Sawyer Birnbaum, <span class="me">Ziyang Luo</span>, Yanis Miraoui, Akash Palrecha, Stefano Ermon, Aditya Grover, Volodymyr Kuleshov</p>
+                            <p class="pub-venue">arXiv preprint</p>
+                            <p class="pub-tldr">Ultra-fast language models based on diffusion: the first commercial-scale diffusion language model.</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="mercury: ultra-fast" data-fallback="106">106</b> citations</span><a href="https://arxiv.org/abs/2506.17298" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://www.inceptionlabs.ai/blog" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Blog</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">EMNLP</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models</h3>
+                            <p class="pub-authors">Zixin Chen, Hongzhan Lin, Kaixin Li, <span class="me">Ziyang Luo</span>, Yayue Deng, Jing Ma</p>
+                            <p class="pub-venue">EMNLP 2025</p>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal">
+                        <div class="pub-badge conf"><span class="pub-venue-short">EMNLP</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique</h3>
+                            <p class="pub-authors">Gailun Zeng, <span class="me">Ziyang Luo</span>, Hongzhan Lin, Yuchen Tian, Kaixin Li, Ziyang Gong, Jianxiong Guo, Jing Ma</p>
+                            <p class="pub-venue">EMNLP 2025</p>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="agents multimodal" data-selected>
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Aria-UI: Visual Grounding for GUI Instructions</h3>
+                            <p class="pub-authors">Yuhao Yang, Yue Wang, Dongxu Li, <span class="me">Ziyang Luo</span>, Bei Chen, Chao Huang, and Junnan Li</p>
+                            <p class="pub-venue">ACL 2025</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="aria-ui" data-fallback="187">187</b> citations</span><a href="https://arxiv.org/abs/2412.16256" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="code">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Kaixin Li, Hongzhan Lin, Yuchen Tian, Mohan Kankanhalli, and Jing Ma</p>
+                            <p class="pub-venue">ACL 2025</p>
+                            <div class="pub-foot"><a href="https://aclanthology.org/2025.acl-long.14/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Meme Harmfulness</h3>
+                            <p class="pub-authors">Zixin Chen, Hongzhan Lin, Kaixin Li, <span class="me">Ziyang Luo</span>, Zhen Ye, Guang Chen, Zhiyong Huang, Jing Ma</p>
+                            <p class="pub-venue">ACL 2025</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/pdf/2507.01702" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">SHARP: Unlocking Interactive Hallucination via Stance Transfer in Role-Playing Agents</h3>
+                            <p class="pub-authors">Chuyi Kong, <span class="me">Ziyang Luo</span>, Hongzhan Lin, Zhiyuan Fan, Yaxin Fan, Yuxi SUN, Jing Ma</p>
+                            <p class="pub-venue">ACL 2025</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/pdf/2411.07965" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal" data-selected>
+                        <div class="pub-badge conf"><span class="pub-venue-short">CVPR</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">VideoAutoArena: An Automated Arena for Evaluating Large Multimodal Models in Video Analysis through User Simulation</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Haoning Wu, Dongxu Li, Jing Ma, Mohan Kankanhalli, and Junnan Li</p>
+                            <p class="pub-venue">CVPR 2025</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/pdf/2411.13281" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://videoautoarena.github.io/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Project</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="agents multimodal" data-selected>
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACM MM</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use</h3>
+                            <p class="pub-authors">Kaixin Li, Ziyang Meng, Hongzhan Lin, <span class="me">Ziyang Luo</span>, Yuchen Tian, Jing Ma, Zhiyong Huang and Tat-Seng Chua</p>
+                            <p class="pub-venue">ACM Multimedia 2025</p>
+                            <p class="pub-tldr">A widely used GUI-grounding benchmark: 1,581 expert-annotated tasks across 23 professional, high-resolution applications.</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="screenspot-pro" data-fallback="378">378</b> citations</span><a href="https://likaixin2000.github.io/papers/ScreenSpot_Pro.pdf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://gui-agent.github.io/grounding-leaderboard/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Project</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal code">
+                        <div class="pub-badge conf"><span class="pub-venue-short">NAACL</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">ScratchEval: Are GPT-4o Smarter than My Child? Evaluating Large Multimodal Models with Visual Programming Challenges</h3>
+                            <p class="pub-authors">Rao Fu, <span class="me">Ziyang Luo</span>, Hongzhan Lin, Zhen Ye, Jing Ma</p>
+                            <p class="pub-venue">NAACL 2025</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/abs/2411.18932" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/HKBUNLP/ScratchEval" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="code safety" data-selected>
+                        <div class="pub-badge conf"><span class="pub-venue-short">AAAI</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">CodeHalu: Code Hallucinations in LLMs Driven by Execution-based Verification</h3>
+                            <p class="pub-authors">Yuchen Tian, Weixiang Yan, Qian Yang, Xuandong Zhao, Qian Chen, Wen Wang, <span class="me">Ziyang Luo</span>, Lei Ma, Dawn Song</p>
+                            <p class="pub-venue">AAAI 2025</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="codehalu" data-fallback="124">124</b> citations</span><a href="https://arxiv.org/abs/2405.00253" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/yuchen814/CodeHalu" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="code">
+                        <div class="pub-badge conf"><span class="pub-venue-short">COLING</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">CodeJudge-Eval: Can Large Language Models be Good Judges in Code Understanding?</h3>
+                            <p class="pub-authors">Yuwei Zhao*, <span class="me">Ziyang Luo</span>*, Yuchen Tian, Hongzhan Lin, Weixiang Yan, Annan Li, and Jing Ma</p>
+                            <p class="pub-venue">COLING 2025</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/abs/2408.10718" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://huggingface.co/datasets/CodeResearch/CodeJudge-Eval" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg>Data</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety">
+                        <div class="pub-badge journal"><span class="pub-venue-short">TKDE</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">EXPLAINHM++: Explainable Harmful Meme Detection with Retrieval-Augmented Debate between Large Multimodal Models</h3>
+                            <p class="pub-authors">Hongzhan Lin, Wei Gao, Jing Ma, Yang Deng, <span class="me">Ziyang Luo</span>, Bo Wang, Ruichao Yang, Tat-Seng Chua</p>
+                            <p class="pub-venue">The IEEE Transactions on Knowledge and Data Engineering (TKDE)</p>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety">
+                        <div class="pub-badge journal"><span class="pub-venue-short">TIST</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">GOAT-Bench: Safety Insights to Large Multimodal Models through Meme-Based Social Abuse</h3>
+                            <p class="pub-authors">Hongzhan Lin*, <span class="me">Ziyang Luo</span>*, Bo Wang, Ruichao Yang, and Jing Ma</p>
+                            <p class="pub-venue">ACM Transactions on Intelligent Systems and Technology (TIST)</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="goat-bench" data-fallback="90">90</b> citations</span><a href="https://arxiv.org/abs/2401.01523" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://goatlmm.github.io/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg>Data</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm safety">
+                        <div class="pub-badge journal"><span class="pub-venue-short">TACL</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">RepreGuard: Detecting LLM-Generated Text by Revealing Hidden Representation Patterns</h3>
+                            <p class="pub-authors">Xin Chen, Junchao Wu, Shu Yang, Runzhe Zhan, Zeyu Wu, <span class="me">Ziyang Luo</span>, Di Wang, Min Yang, Lidia S. Chao, Derek F. Wong</p>
+                            <p class="pub-venue">Transactions of the Association for Computational Linguistics (TACL)</p>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ICLR-W</span><span class="pub-year">2025</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models</h3>
+                            <p class="pub-authors">Shengkang Wang*, Hongzhan Lin*, <span class="me">Ziyang Luo</span>*, Zhen Ye, Guang Chen, and Jing Ma</p>
+                            <p class="pub-venue">ICLR 2025 Workshop</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/pdf/2406.11288" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/wskbest/MFC-Bench" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg>Data</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="code" data-selected>
+                        <div class="pub-badge conf"><span class="pub-venue-short">ICLR</span><span class="pub-year">2024</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">WizardCoder: Empowering Code Large Language Models with Evol-Instruct</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Can Xu, Pu Zhao, Qingfeng Sun, Xiubo Geng, Wenxiang Hu, Chongyang Tao, Jing Ma, Qingwei Lin, and Daxin Jiang</p>
+                            <p class="pub-venue">ICLR 2024</p>
+                            <p class="pub-tldr">Code LLMs trained with Code Evol-Instruct; the strongest open-source code LLM at its release.</p>
+                            <div class="pub-foot"><span class="pub-hl">Creator</span><span class="chip chip-cite pub-cites"><b data-cite="wizardcoder: empowering" data-fallback="1284">1,284</b> citations</span><a href="https://arxiv.org/abs/2306.08568" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://huggingface.co/WizardLM/WizardCoder-15B-V1.0" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 16-9 5-9-5V8l9-5 9 5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>Model</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="code">
+                        <div class="pub-badge conf"><span class="pub-venue-short">EMNLP</span><span class="pub-year">2024</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Xin Li, Hongzhan Lin, Jing Ma, and Lidong Bing</p>
+                            <p class="pub-venue">EMNLP 2024</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/abs/2410.00558" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="agents multimodal safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">EMNLP</span><span class="pub-year">2024</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Towards Low-Resource Harmful Meme Detection with LMM Agents</h3>
+                            <p class="pub-authors">Jianzhao Huang, Hongzhan Lin, Ziyan Liu, <span class="me">Ziyang Luo</span>, Guang Chen, and Jing Ma</p>
+                            <p class="pub-venue">EMNLP 2024</p>
+                            <div class="pub-foot"><a href="https://aclanthology.org/2024.emnlp-main.136/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal code">
+                        <div class="pub-badge conf"><span class="pub-venue-short">EMNLP</span><span class="pub-year">2024</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">MMCode: Evaluating Multi-Modal Code Large Language Models with Visually Rich Programming Problems</h3>
+                            <p class="pub-authors">Kaixin Li, Yuchen Tian, Qisheng Hu, <span class="me">Ziyang Luo</span>, and Jing Ma</p>
+                            <p class="pub-venue">EMNLP 2024</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/pdf/2404.09486.pdf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://huggingface.co/datasets/likaixin/MMCode" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg>Data</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2024</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models</h3>
+                            <p class="pub-authors">Zixin Chen, Hongzhan Lin, <span class="me">Ziyang Luo</span>, Mingfei Cheng, Jing Ma, and Guang Chen</p>
+                            <p class="pub-venue">ACL 2024</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/abs/2405.00390" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/Lbotirx/CofiPara" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety" data-selected>
+                        <div class="pub-badge conf"><span class="pub-venue-short">WWW</span><span class="pub-year">2024</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Towards Explainable Harmful Meme Detection through Multimodal Debate between Large Language Models</h3>
+                            <p class="pub-authors">Hongzhan Lin, <span class="me">Ziyang Luo</span>, Wei Gao, Jing Ma, Bo Wang, and Ruichao Yang</p>
+                            <p class="pub-venue">WWW 2024</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="towards explainable harmful meme detection through multimodal debate" data-fallback="165">165</b> citations</span><a href="https://arxiv.org/abs/2401.13298" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/HKBUNLP/ExplainHM-WWW2024" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ICCV</span><span class="pub-year">2023</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">LexLIP: Lexicon-Bottlenecked Language-Image Pre-Training for Large-Scale Image-Text Sparse Retrieval</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Pu Zhao, Can Xu, Xiubo Geng, Tao Shen, Chongyang Tao, Jing Ma, Qingwei Lin, and Daxin Jiang</p>
+                            <p class="pub-venue">ICCV 2023</p>
+                            <div class="pub-foot"><a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Luo_LexLIP_Lexicon-Bottlenecked_Language-Image_Pre-Training_for_Large-Scale_Image-Text_Sparse_Retrieval_ICCV_2023_paper.pdf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/ChiYeungLaw/LexLIP-ICCV23" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">EMNLP</span><span class="pub-year">2023</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Beneath the Surface: Unveiling Harmful Memes with Multimodal Reasoning Distilled from Large Language Models</h3>
+                            <p class="pub-authors">Hongzhan Lin*, <span class="me">Ziyang Luo</span>*, Jing Ma, and Long Chen</p>
+                            <p class="pub-venue">EMNLP 2023</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="beneath the surface" data-fallback="86">86</b> citations</span><a href="https://aclanthology.org/2023.findings-emnlp.611/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/HKBUNLP/Mr.Harm-EMNLP2023" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="safety" data-selected>
+                        <div class="pub-badge conf"><span class="pub-venue-short">AAAI</span><span class="pub-year">2023</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Zero-Shot Rumor Detection with Propagation Structure via Prompt Learning</h3>
+                            <p class="pub-authors">Hongzhan Lin, Pengyao Yi, Jing Ma, Haiyun Jiang, <span class="me">Ziyang Luo</span>, Shuming Shi, Ruifang Liu</p>
+                            <p class="pub-venue">AAAI 2023</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="zero-shot rumor detection" data-fallback="131">131</b> citations</span><a href="https://arxiv.org/abs/2212.01117" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">COLING</span><span class="pub-year">2022</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">A Coarse-to-fine Cascaded Evidence-Distillation Neural Network for Explainable Fake News Detection</h3>
+                            <p class="pub-authors">Zhiwei Yang, Jing Ma, Hechang Chen, Hongzhan Lin, <span class="me">Ziyang Luo</span>, Yi Chang</p>
+                            <p class="pub-venue">COLING 2022</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="coarse-to-fine cascaded evidence-distillation" data-fallback="95">95</b> citations</span><a href="https://aclanthology.org/2022.coling-1.230/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="multimodal">
+                        <div class="pub-badge conf"><span class="pub-venue-short">EMNLP</span><span class="pub-year">2022</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Conditioned Masked Language and Image Modeling for Image-Text Dense Retrieval</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Yadong Xi, Rongsheng Zhang, Gongzheng Li, Zeng Zhao, and Jing Ma</p>
+                            <p class="pub-venue">EMNLP 2022</p>
+                            <div class="pub-foot"><a href="https://aclanthology.org/2022.findings-emnlp.10/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm">
+                        <div class="pub-badge conf"><span class="pub-venue-short">NAACL</span><span class="pub-year">2022</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">DecBERT: Enhancing the Language Understanding of BERT with Causal Attention Masks</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Yadong Xi, Jing Ma, Zhiwei Yang, Xiaoxi Mao, Changjie Fan, Rongsheng Zhang</p>
+                            <p class="pub-venue">NAACL 2022</p>
+                            <div class="pub-foot"><a href="https://aclanthology.org/2022.findings-naacl.89/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm">
+                        <div class="pub-badge conf"><span class="pub-venue-short">NAACL</span><span class="pub-year">2022</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Easy and Efficient Transformer: Scalable Inference Solution for Large NLP Model</h3>
+                            <p class="pub-authors">Yadong Xi, Gongzheng Li, Jingzhen Ding, Duan Wang, <span class="me">Ziyang Luo</span>, Rongsheng Zhang, Bai Liu, Changjie Fan, Xiaoxi Mao, Zeng Zhao</p>
+                            <p class="pub-venue">NAACL 2022</p>
+                            <div class="pub-foot"><a href="https://aclanthology.org/2022.naacl-industry.8/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm">
+                        <div class="pub-badge conf"><span class="pub-venue-short">ACL</span><span class="pub-year">2021</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Positional Artefacts Propagate Through Masked Language Model Embeddings</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Artur Kulmizev, and Xiaoxi Mao</p>
+                            <p class="pub-venue">ACL 2021</p>
+                            <div class="pub-foot"><a href="https://aclanthology.org/2021.acl-long.413/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm">
+                        <div class="pub-badge conf"><span class="pub-venue-short">CIKM</span><span class="pub-year">2021</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Smoothing with Fake Label</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span>, Yadong Xi, and Xiaoxi Mao</p>
+                            <p class="pub-venue">CIKM 2021</p>
+                            <div class="pub-foot"><a href="/research/Fake_Label_CIKM.pdf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm safety">
+                        <div class="pub-badge conf"><span class="pub-venue-short">GeBNLP</span><span class="pub-year">2021</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Gender Bias Hidden Behind Chinese Word Embeddings: The Case of Chinese Adjectives</h3>
+                            <p class="pub-authors">Meichun Jiao, <span class="me">Ziyang Luo</span></p>
+                            <p class="pub-venue">GeBNLP 2021</p>
+                            <div class="pub-foot"><a href="https://aclanthology.org/2021.gebnlp-1.2/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub" data-topics="lm">
+                        <div class="pub-badge conf"><span class="pub-venue-short">EACL-SRW</span><span class="pub-year">2021</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Have Attention Heads in BERT Learned Constituency Grammar?</h3>
+                            <p class="pub-authors"><span class="me">Ziyang Luo</span></p>
+                            <p class="pub-venue">EACL 2021 SRW</p>
+                            <div class="pub-foot"><a href="https://aclanthology.org/2021.eacl-srw.2/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a></div>
+                        </div>
+                    </li>
+            </ol>
+            <p class="pubs-empty" id="pubs-empty" hidden>No papers match this filter.</p>
+
+            <section class="pubs-extra">
+                <h2>Open-Source Projects</h2>
+                <ol class="pub-list compact">
+                    <li class="pub">
+                        <div class="pub-badge oss"><span class="pub-venue-short">Alibaba</span><span class="pub-year">2024</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs</h3>
+                            <p class="pub-authors">VideoLLaMA Team@Alibaba</p>
+                            <div class="pub-foot"><span class="chip chip-cite pub-cites"><b data-cite="videollama 2" data-fallback="1183">1,183</b> citations</span><a href="https://arxiv.org/pdf/2406.07476" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA2" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub">
+                        <div class="pub-badge oss"><span class="pub-venue-short">Microsoft</span><span class="pub-year">2023</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">WizardCoder: Empowering Code Large Language Models with Evol-Instruct</h3>
+                            <p class="pub-authors">WizardLM Team@Microsoft</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/abs/2306.08568" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://github.com/nlpxucan/WizardLM" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+                        </div>
+                    </li>
+                    <li class="pub">
+                        <div class="pub-badge oss"><span class="pub-venue-short">Community</span><span class="pub-year">2024</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">AURORA-M: The First Open Source Multilingual Language Model Red-teamed according to the U.S. Executive Order</h3>
+                            <p class="pub-authors">Aurora-M Open-Source Community</p>
+                            <div class="pub-foot"><a href="https://arxiv.org/pdf/2404.00399.pdf" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a><a href="https://huggingface.co/collections/aurora-m/aurora-m-models-65fdfdff62471e09812f5407" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 16-9 5-9-5V8l9-5 9 5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>Models</a></div>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="pubs-extra">
+                <h2>Master Thesis</h2>
+                <ol class="pub-list compact">
+                    <li class="pub">
+                        <div class="pub-badge thesis"><span class="pub-venue-short">Uppsala</span><span class="pub-year">2021</span></div>
+                        <div class="pub-body">
+                            <h3 class="pub-title">Analyzing the Anisotropy Phenomenon in Transformer-based Masked Language Models</h3>
+                            <p class="pub-authors">Supervised by <a href="https://scholar.google.nl/citations?hl=en&amp;user=Cgg6_W0AAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Artur Kulmizev</a>, Uppsala University</p>
+                            <div class="pub-foot"><a href="http://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1565827&amp;dswid=61" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Thesis</a></div>
+                        </div>
+                    </li>
+                </ol>
+            </section>
         </div>
     </main>
     <footer class="site-footer">
@@ -495,21 +535,25 @@
         const backToTop = document.getElementById('back-to-top');
         const html = document.documentElement;
 
-        const getPreferredTheme = () => {
-            const saved = localStorage.getItem('theme');
-            return saved || 'dark';
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+        const getSavedTheme = () => {
+            try { return localStorage.getItem('theme-choice'); } catch (e) { return null; }
         };
 
-        const setTheme = (theme) => {
-            html.setAttribute('data-theme', theme);
-            localStorage.setItem('theme', theme);
-        };
+        const applyTheme = (theme) => html.setAttribute('data-theme', theme);
 
-        setTheme(getPreferredTheme());
+        applyTheme(getSavedTheme() || (systemDark.matches ? 'dark' : 'light'));
+
+        // Follow system changes until the visitor picks a theme themselves.
+        systemDark.addEventListener('change', (e) => {
+            if (!getSavedTheme()) applyTheme(e.matches ? 'dark' : 'light');
+        });
 
         themeToggle.addEventListener('click', () => {
-            const current = html.getAttribute('data-theme');
-            setTheme(current === 'dark' ? 'light' : 'dark');
+            const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            applyTheme(next);
+            try { localStorage.setItem('theme-choice', next); } catch (e) {}
         });
 
         hamburger.addEventListener('click', () => {
@@ -532,5 +576,7 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     </script>
+    <script src="pubs.js" defer></script>
+    <script src="home.js" defer></script>
 </body>
 </html>
