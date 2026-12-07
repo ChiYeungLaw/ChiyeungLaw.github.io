@@ -3,13 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ziyang Luo | Amazon / Kiro</title>
-    <meta name="description" content="Ziyang Luo works on reinforcement learning and post-training for coding agents at Amazon/Kiro.">
+    <title>Ziyang Luo | Agentic LLMs &amp; RL for Coding Agents</title>
+    <meta name="description" content="Ziyang Luo works on agentic LLMs and RL for coding agents at AWS Kiro. Creator of WizardCoder; first author of MCP-Universe; StateAct, SFR-CUA, GTA1 and ScreenSpot-Pro.">
     <meta name="keywords" content="Ziyang Luo, Kiro, Amazon, Coding Agents, Reinforcement Learning, Post-Training, Agentic RL, WizardCoder">
-    <meta property="og:title" content="Ziyang Luo | Amazon / Kiro">
-    <meta property="og:description" content="Working on reinforcement learning and post-training for coding agents at Amazon/Kiro.">
+    <meta property="og:title" content="Ziyang Luo | Agentic LLMs &amp; RL for Coding Agents">
+    <meta property="og:description" content="Agentic LLMs and RL for coding agents at AWS Kiro. Creator of WizardCoder; MCP-Universe; computer-use agents.">
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="home.css">
     <link rel="icon" type="image/jpeg" href="images/me.jpg">
     <script>
         // 立即设置主题，防止页面闪烁
@@ -33,7 +34,8 @@
                 </button>
                 <div class="nav-links" id="nav-links">
                 <a href="index.html" class="nav-link active">Home</a>
-                <a href="research.html" class="nav-link">Research</a>
+                <a href="index.html#projects" class="nav-link">Projects</a>
+                <a href="research.html" class="nav-link">Publications</a>
                 <a href="contact.html" class="nav-link">Contact</a>
                 <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
                     <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
@@ -63,8 +65,8 @@
                     </div>
                     <div class="profile-info">
                         <h2>Ziyang Luo</h2>
-                        <p class="subtitle role-title">Researcher</p>
-                        <p class="subtitle affiliation"><img src="images/logos/aws.svg" alt="AWS Logo" class="aws-logo">Amazon / Kiro</p>
+                        <p class="subtitle role-title">Applied Scientist II</p>
+                        <p class="subtitle affiliation"><img src="images/logos/aws.svg" alt="AWS Logo" class="aws-logo">AWS Kiro &middot; RL Scaling</p>
                         <div class="social-links">
                             <a href="https://github.com/ChiYeungLaw" target="_blank" rel="noopener noreferrer" class="social-link">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="social-icon" fill="currentColor" viewBox="0 0 24 24">
@@ -91,6 +93,14 @@
                                 LinkedIn
                             </a>
                         </div>
+                        <a class="impact-panel" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Open Google Scholar profile">
+                            <div class="impact-stats">
+                                <div><span class="impact-num" data-gs="citedby" data-fallback="4582">4,582</span><span class="impact-label">Citations</span></div>
+                                <div><span class="impact-num" data-gs="hindex" data-fallback="25">25</span><span class="impact-label">h-index</span></div>
+                                <div><span class="impact-num" data-stars-total>11.9k</span><span class="impact-label">GitHub stars</span></div>
+                            </div>
+                            <div class="impact-src" data-gs-updated>Google Scholar</div>
+                        </a>
                     </div>
                 </div>
 
@@ -99,57 +109,195 @@
                         <h2>About Me</h2>
                         <div class="text-content">
                             <p>
-                                I am currently working on reinforcement learning and post-training for coding agents at <span class="institution"><img src="images/logos/aws.svg" alt="AWS Logo" class="logo-small aws-logo"></span> <strong class="highlight-text">Amazon / Kiro</strong>.
+                                I am an Applied Scientist II at <span class="institution"><img src="images/logos/aws.svg" alt="AWS Logo" class="logo-small aws-logo"></span> <a href="https://kiro.dev/" target="_blank" rel="noopener noreferrer"><strong class="highlight-text">AWS Kiro</strong></a>, scaling reinforcement learning for coding agents. I work on <strong class="highlight-text">agentic LLMs</strong>: agents that write code, operate computers and use tools, and the RL that trains them.
                             </p>
-                            <p>
-                                Previously, I was the creator of <a href="https://arxiv.org/abs/2306.08568" target="_blank" rel="noopener noreferrer"><strong class="highlight-text">WizardCoder</strong></a> and worked on a range of widely recognized projects across language, multimodal, and agentic AI, including <a href="https://arxiv.org/abs/2406.07476" target="_blank" rel="noopener noreferrer"><strong class="highlight-text">VideoLLaMA2</strong></a>, <a href="https://arxiv.org/abs/2504.07981" target="_blank" rel="noopener noreferrer"><strong class="highlight-text">ScreenSpot-Pro</strong></a>, <a href="https://arxiv.org/abs/2508.14704" target="_blank" rel="noopener noreferrer"><strong class="highlight-text">MCP-Universe</strong></a>, and <a href="https://arxiv.org/pdf/2607.22798" target="_blank" rel="noopener noreferrer"><strong class="highlight-text">StateAct (SFR-CUA)</strong></a>. I was also deeply involved in the development of the open-source
-                                <span class="institution">
-                                    <img src="images/logos/Wizard.webp" alt="WizardLM Logo" class="logo-small" style="width: 1em; height: auto;">
-                                </span>
-                                <a href="https://github.com/nlpxucan/WizardLM" target="_blank" rel="noopener noreferrer">WizardLM</a>
-                                project and contributed to
-                                <a href="https://www.inceptionlabs.ai/blog" target="_blank" rel="noopener noreferrer">Mercury</a>, the first commercial-scale diffusion language model. My work has resulted in more than 30 publications at leading AI conferences, including ICLR, CVPR, ICCV, ACL, and EMNLP.
-                            </p>
-                            <p>
-                                I obtained my PhD in Computer Science from
-                                <span class="institution">
-                                    <img src="images/logos/hkbu.png" alt="HKBU Logo" class="logo-small" style="width: 1.3em; height: auto;">
-                                </span>
-                                Hong Kong Baptist University (2025). Previously, I was a visiting researcher at 
-                                <span class="institution">
-                                    <img src="images/logos/nus.png" alt="NUS Logo" class="logo-small" style="width: 1.1em; height: auto;">
-                                </span>
-                                the National University of Singapore (2024), collaborating with
-                                <a href="https://www.comp.nus.edu.sg/~mohan/" target="_blank" rel="noopener noreferrer">
-                                    Prof. Mohan Kankanhalli
-                                </a>. I have also worked at
-                                <span class="institution">
-                                    <img src="images/logos/Salesforce.com_logo.svg.png" alt="Salesforce Logo" class="logo-small" style="width: 1.8em; height: auto;">
-                                </span>
-                                Salesforce Research,
-                                <span class="institution">
-                                    <svg class="logo-small" style="width: 1em; height: 1em;" viewBox="0 0 22 22" role="img" aria-label="Microsoft Logo">
-                                        <rect x="0" y="0" width="10" height="10" fill="#f25022" />
-                                        <rect x="12" y="0" width="10" height="10" fill="#7fba00" />
-                                        <rect x="0" y="12" width="10" height="10" fill="#00a4ef" />
-                                        <rect x="12" y="12" width="10" height="10" fill="#ffb900" />
-                                    </svg>
-                                </span>
-                                Microsoft Research and
-                                <span class="institution">
-                                    <img src="images/logos/alibaba.png" alt="Alibaba Logo" class="logo-small" style="width: 1.4em; height: auto;">
-                                </span>
-                                Alibaba.
-                                For research collaboration or other inquiries, please visit the <a href="contact.html">contact page</a> or reach out via WeChat (ID: chiyeunglaw).
+                            <p class="about-prev">
+                                Previously Research Scientist at
+                                <span class="institution"><img src="images/logos/Salesforce.com_logo.svg.png" alt="Salesforce Logo" class="logo-small" style="width: 1.8em; height: auto;"></span> Salesforce AI Research; research intern at
+                                <span class="institution"><svg class="logo-small" style="width: 1em; height: 1em;" viewBox="0 0 22 22" role="img" aria-label="Microsoft Logo"><rect x="0" y="0" width="10" height="10" fill="#f25022" /><rect x="12" y="0" width="10" height="10" fill="#7fba00" /><rect x="0" y="12" width="10" height="10" fill="#00a4ef" /><rect x="12" y="12" width="10" height="10" fill="#ffb900" /></svg></span> Microsoft Research,
+                                <span class="institution"><img src="images/logos/alibaba.png" alt="Alibaba Logo" class="logo-small" style="width: 1.4em; height: auto;"></span> Alibaba and 01.AI.
+                                PhD in CS from <span class="institution"><img src="images/logos/hkbu.png" alt="HKBU Logo" class="logo-small" style="width: 1.3em; height: auto;"></span> HKBU (2025). Reach me via the <a href="contact.html">contact page</a> or WeChat (chiyeunglaw).
                             </p>
                         </div>
                     </section>
+
+                    <section class="about-me projects" id="projects">
+                        <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+                            <symbol id="i-star" viewBox="0 0 16 16"><path fill="currentColor" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></symbol>
+                            <symbol id="i-cite" viewBox="0 0 24 24"><path fill="currentColor" d="M5.242 13.769L0 9.5L12 0l12 9.5l-5.242 4.269C17.548 11.249 14.978 9 12 9c-2.977 0-5.548 2.249-6.758 4.769zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol>
+                        </svg>
+
+                        <div class="projects-head">
+                            <h2>Highlighted Projects</h2>
+                            <a href="research.html" class="all-pubs">All publications &rarr;</a>
+                        </div>
+
+                        <!-- ===== 01 Code Agents ===== -->
+                        <div class="theme-block">
+                            <div class="theme-head">
+                                <span class="theme-num">01</span>
+                                <h3>Code Agents</h3>
+                                <p>From the strongest open code LLM to RL for a production coding agent</p>
+                            </div>
+                            <div class="tiles">
+                                <article class="tile">
+                                    <div class="tile-top"><h4>Kiro RL Scaling</h4><span class="tile-year">2026&ndash;Now</span></div>
+                                    <div class="tile-meta">AWS Kiro &middot; RL Scaling Team</div>
+                                    <p class="tile-desc">RL post-training for AWS's agentic coding product: reward design, RL algorithms and behavior shaping at frontier scale.</p>
+                                    <div class="tile-foot">
+                                        <div class="impact"><span class="chip chip-tag">In production</span></div>
+                                        <div class="tile-links"><a href="https://kiro.dev/" target="_blank" rel="noopener noreferrer">Kiro</a></div>
+                                    </div>
+                                </article>
+                                <article class="tile">
+                                    <div class="tile-top"><h4>WizardCoder</h4><span class="tile-year">ICLR 2024</span></div>
+                                    <div class="tile-meta">Creator &middot; First author &middot; Microsoft Research</div>
+                                    <p class="tile-desc">The strongest open-source code LLM at its release, built with Code Evol-Instruct. Core member of WizardLM.</p>
+                                    <div class="tile-foot">
+                                        <div class="impact">
+                                            <a class="chip chip-star" href="https://github.com/nlpxucan/WizardLM" target="_blank" rel="noopener noreferrer" title="GitHub stars (WizardLM)"><svg><use href="#i-star"/></svg><b data-repo="nlpxucan/WizardLM" data-fallback="9500">9.5k</b></a>
+                                            <a class="chip chip-cite" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar citations"><svg><use href="#i-cite"/></svg><b data-cite="wizardcoder: empowering" data-fallback="1201">1,201</b> cites</a>
+                                        </div>
+                                        <div class="tile-links">
+                                            <a href="https://arxiv.org/abs/2306.08568" target="_blank" rel="noopener noreferrer">Paper</a>
+                                            <a href="https://github.com/nlpxucan/WizardLM" target="_blank" rel="noopener noreferrer">Code</a>
+                                            <a href="https://huggingface.co/WizardLM/WizardCoder-15B-V1.0" target="_blank" rel="noopener noreferrer">Model</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <!-- ===== 02 MCP-Universe ===== -->
+                        <div class="theme-block">
+                            <div class="theme-head">
+                                <span class="theme-num">02</span>
+                                <h3>MCP-Universe</h3>
+                                <p>Benchmark and RL framework for tool-use agents on real MCP servers</p>
+                                <a class="chip chip-star theme-stars" href="https://github.com/SalesforceAIResearch/MCP-Universe" target="_blank" rel="noopener noreferrer" title="GitHub stars of the shared MCP-Universe repository"><svg><use href="#i-star"/></svg><b data-repo="SalesforceAIResearch/MCP-Universe" data-fallback="600">600</b> stars</a>
+                            </div>
+                            <div class="tiles">
+                                <article class="tile">
+                                    <div class="tile-top"><h4>MCP-Universe Benchmark</h4><span class="tile-year">2025</span></div>
+                                    <div class="tile-meta">First author &middot; Salesforce AI Research</div>
+                                    <p class="tile-desc">231 long-horizon tasks on 11 real-world MCP servers; even GPT-5 solves under half. Featured in <a href="https://venturebeat.com/ai/mcp-universe-benchmark-shows-gpt-5-fails-more-than-half-of-real-world-orchestration-tasks" target="_blank" rel="noopener noreferrer">VentureBeat</a>.</p>
+                                    <div class="tile-foot">
+                                        <div class="impact">
+                                            <a class="chip chip-cite" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar citations"><svg><use href="#i-cite"/></svg><b data-cite="mcp-universe: benchmarking" data-fallback="117">117</b> cites</a>
+                                        </div>
+                                        <div class="tile-links">
+                                            <a href="https://arxiv.org/abs/2508.14704" target="_blank" rel="noopener noreferrer">Paper</a>
+                                            <a href="https://github.com/SalesforceAIResearch/MCP-Universe" target="_blank" rel="noopener noreferrer">Code</a>
+                                            <a href="https://mcp-universe.github.io/" target="_blank" rel="noopener noreferrer">Site</a>
+                                        </div>
+                                    </div>
+                                </article>
+                                <article class="tile">
+                                    <div class="tile-top"><h4>MCP-Universe RL</h4><span class="tile-year">2026</span></div>
+                                    <div class="tile-meta">First author &middot; Salesforce AI Research</div>
+                                    <p class="tile-desc">Scalable RL for multi-turn tool-use agents: 2.8&times; rollout throughput; SWE success 11% &rarr; 43% in 60 GRPO steps.</p>
+                                    <div class="tile-foot">
+                                        <div class="impact">
+                                            <a class="chip chip-cite" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar citations" hidden><svg><use href="#i-cite"/></svg><b data-cite="mcp-universe rl"></b> cites</a>
+                                        </div>
+                                        <div class="tile-links">
+                                            <a href="https://arxiv.org/abs/2608.22167" target="_blank" rel="noopener noreferrer">Paper</a>
+                                            <a href="https://github.com/SalesforceAIResearch/MCP-Universe" target="_blank" rel="noopener noreferrer">Code</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <!-- ===== 03 Computer-Use Agents ===== -->
+                        <div class="theme-block">
+                            <div class="theme-head">
+                                <span class="theme-num">03</span>
+                                <h3>Computer-Use Agents</h3>
+                                <p>Code-first actions, test-time scaling and GUI grounding</p>
+                            </div>
+                            <div class="tiles">
+                                <article class="tile wide">
+                                    <div class="tile-top"><h4>StateAct &amp; SFR-CUA</h4><span class="tile-year">2026</span></div>
+                                    <div class="tile-meta">Co-first author (StateAct) &middot; Co-lead developer (SFR-CUA) &middot; Salesforce AI Research</div>
+                                    <p class="tile-desc">A code-first computer-use agent that acts on program state and calls SFR-CUA, our 31B GUI model on par with Claude's computer-use model, only when it needs pixels. OSWorld 2.0: 20.6% &rarr; 26.9% at 9&times; lower cost.</p>
+                                    <div class="tile-foot">
+                                        <div class="impact">
+                                            <span class="chip chip-tag">In production</span>
+                                            <a class="chip chip-cite" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar citations" hidden><svg><use href="#i-cite"/></svg><b data-cite="stateact"></b> cites</a>
+                                        </div>
+                                        <div class="tile-links">
+                                            <a href="https://arxiv.org/abs/2607.22798" target="_blank" rel="noopener noreferrer">Paper</a>
+                                        </div>
+                                    </div>
+                                </article>
+                                <article class="tile">
+                                    <div class="tile-top"><h4>GTA1</h4><span class="tile-year">ICLR 2026</span></div>
+                                    <div class="tile-meta">GUI Test-time Scaling Agent &middot; Salesforce</div>
+                                    <p class="tile-desc">Test-time scaling with an RL-trained grounding model; state of the art on OSWorld at release.</p>
+                                    <div class="tile-foot">
+                                        <div class="impact">
+                                            <a class="chip chip-star" href="https://github.com/Yan98/GTA1" target="_blank" rel="noopener noreferrer" title="GitHub stars"><svg><use href="#i-star"/></svg><b data-repo="Yan98/GTA1" data-fallback="130">130</b></a>
+                                            <a class="chip chip-cite" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar citations" hidden><svg><use href="#i-cite"/></svg><b data-cite="gui test-time scaling"></b> cites</a>
+                                        </div>
+                                        <div class="tile-links">
+                                            <a href="https://arxiv.org/abs/2507.05791" target="_blank" rel="noopener noreferrer">Paper</a>
+                                            <a href="https://github.com/Yan98/GTA1" target="_blank" rel="noopener noreferrer">Code</a>
+                                        </div>
+                                    </div>
+                                </article>
+                                <article class="tile">
+                                    <div class="tile-top"><h4>ScreenSpot-Pro</h4><span class="tile-year">ACM MM 2025</span></div>
+                                    <div class="tile-meta">GUI grounding benchmark</div>
+                                    <p class="tile-desc">Widely used benchmark of 1,581 expert-annotated tasks across 23 professional, high-resolution apps.</p>
+                                    <div class="tile-foot">
+                                        <div class="impact">
+                                            <a class="chip chip-star" href="https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding" target="_blank" rel="noopener noreferrer" title="GitHub stars"><svg><use href="#i-star"/></svg><b data-repo="likaixin2000/ScreenSpot-Pro-GUI-Grounding" data-fallback="396">396</b></a>
+                                            <a class="chip chip-cite" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar citations"><svg><use href="#i-cite"/></svg><b data-cite="screenspot-pro" data-fallback="271">271</b> cites</a>
+                                        </div>
+                                        <div class="tile-links">
+                                            <a href="https://arxiv.org/abs/2504.07981" target="_blank" rel="noopener noreferrer">Paper</a>
+                                            <a href="https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding" target="_blank" rel="noopener noreferrer">Code</a>
+                                            <a href="https://gui-agent.github.io/grounding-leaderboard/" target="_blank" rel="noopener noreferrer">Board</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <!-- ===== Also contributed to ===== -->
+                        <div class="also-block">
+                            <span class="also-label">Also contributed to</span>
+                            <ul class="also-list">
+                                <li>
+                                    <span class="also-name">Aria</span>
+                                    <span class="also-org">01.AI &middot; multimodal MoE</span>
+                                    <span class="also-impact"><a class="chip chip-star" href="https://github.com/rhymes-ai/Aria" target="_blank" rel="noopener noreferrer" title="GitHub stars" hidden><svg><use href="#i-star"/></svg><b data-repo="rhymes-ai/Aria"></b></a></span>
+                                    <span class="also-links"><a href="https://arxiv.org/abs/2410.05993" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/rhymes-ai/Aria" target="_blank" rel="noopener noreferrer">Code</a></span>
+                                </li>
+                                <li>
+                                    <span class="also-name">VideoLLaMA 2</span>
+                                    <span class="also-org">Alibaba &middot; video LLM</span>
+                                    <span class="also-impact"><a class="chip chip-star" href="https://github.com/DAMO-NLP-SG/VideoLLaMA2" target="_blank" rel="noopener noreferrer" title="GitHub stars"><svg><use href="#i-star"/></svg><b data-repo="DAMO-NLP-SG/VideoLLaMA2" data-fallback="1300">1.3k</b></a>
+                                    <a class="chip chip-cite" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar citations"><svg><use href="#i-cite"/></svg><b data-cite="videollama 2" data-fallback="1025">1,025</b></a></span>
+                                    <span class="also-links"><a href="https://arxiv.org/abs/2406.07476" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/DAMO-NLP-SG/VideoLLaMA2" target="_blank" rel="noopener noreferrer">Code</a></span>
+                                </li>
+                                <li>
+                                    <span class="also-name">Mercury</span>
+                                    <span class="also-org">Inception Labs &middot; diffusion LLM</span>
+                                    <span class="also-impact"><a class="chip chip-cite" href="https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar citations" hidden><svg><use href="#i-cite"/></svg><b data-cite="mercury: ultra-fast"></b></a></span>
+                                    <span class="also-links"><a href="https://arxiv.org/abs/2506.17298" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://www.inceptionlabs.ai/blog" target="_blank" rel="noopener noreferrer">Blog</a></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </section>
+
 
                     <section class="latest-news">
                         <h2>Latest News</h2>
                         <div class="news-timeline">
                             <div class="timeline-item">
-                                <div class="timeline-date">Sep 2026</div>
+                                <div class="timeline-date">Aug 2026</div>
                                 <div class="timeline-content">
                                     <p>Joined <strong>Amazon / Kiro</strong> to work on reinforcement learning and post-training for coding agents.</p>
                                 </div>
@@ -249,5 +397,6 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     </script>
+    <script src="home.js" defer></script>
 </body>
 </html>

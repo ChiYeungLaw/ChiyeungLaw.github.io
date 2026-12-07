@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Google Scholar crawler output (published to the google-scholar-stats branch)
+google_scholar_crawler/results/
