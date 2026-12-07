@@ -36,6 +36,8 @@ jobs:
         env:
           GOOGLE_SCHOLAR_ID: VI8NeJEAAAAJ
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add a SERPAPI_KEY repository secret to fetch Scholar reliably via SerpApi.
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python google_scholar_crawler/main.py
 
       - name: Publish to the google-scholar-stats branch
@@ -48,8 +50,8 @@ jobs:
           git commit -q -m "Update Google Scholar stats and GitHub stars"
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" google-scholar-stats
 
-      - name: Flag a failed Google Scholar fetch
-        if: steps.fetch.outputs.scholar_ok != 'true'
+      - name: Flag a failed SerpApi fetch
+        if: steps.fetch.outputs.scholar_status == 'error'
         run: |
-          echo "::error::Google Scholar could not be fetched today. Citations kept their previous values; GitHub stars were still updated."
+          echo "::error::SerpApi could not fetch Google Scholar today. Citations kept their previous values; GitHub stars were still updated."
           exit 1

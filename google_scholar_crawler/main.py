@@ -4,6 +4,13 @@ Writes google_scholar_crawler/results/gs_data.json with:
   - Google Scholar: total citations, h-index, i10-index and per-paper citations
   - GitHub stars for every repository the homepage shows (data-repo="owner/name")
 
+Google Scholar source:
+  - If the SERPAPI_KEY secret is set, use SerpApi's Google Scholar Author API
+    (one request per run, well within the free monthly quota).
+  - Otherwise try Google Scholar directly with `scholarly`. Scholar usually blocks
+    GitHub-hosted runners, so this often fails; the run then keeps the previous
+    citation data and only updates stars.
+
 The workflow restores the previous gs_data.json first, so if one source fails,
 the other is still updated and the failed one keeps its last good values.
 The homepage (home.js) reads this file from the google-scholar-stats branch.
@@ -12,6 +19,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -34,22 +42,54 @@ def load_previous():
         return {}
 
 
-def fetch_scholar():
-    from scholarly import ProxyGenerator, scholarly
+def fetch_scholar_serpapi(api_key):
+    query = urllib.parse.urlencode({
+        "engine": "google_scholar_author",
+        "author_id": SCHOLAR_ID,
+        "hl": "en",
+        "num": 100,
+        "api_key": api_key,
+    })
+    with urllib.request.urlopen(f"https://serpapi.com/search.json?{query}", timeout=60) as resp:
+        res = json.load(resp)
+    if res.get("error"):
+        raise RuntimeError(f"SerpApi: {res['error']}")
 
-    def fetch():
-        author = scholarly.search_author_id(SCHOLAR_ID)
-        scholarly.fill(author, sections=["basics", "indices", "counts", "publications"])
-        return author
+    table = {}
+    for row in res.get("cited_by", {}).get("table", []):
+        for key, val in row.items():
+            table[key] = val.get("all") if isinstance(val, dict) else val
+    citedby = table.get("citations") or 0
+    if citedby <= 0:
+        raise RuntimeError("SerpApi returned no citation count")
 
-    try:
-        author = fetch()
-    except Exception as err:  # Google Scholar often blocks CI IPs; retry via free proxies.
-        print(f"Direct Scholar fetch failed ({err}); retrying through free proxies.", file=sys.stderr)
-        pg = ProxyGenerator()
-        pg.FreeProxies()
-        scholarly.use_proxy(pg)
-        author = fetch()
+    publications = [
+        {
+            "title": art.get("title", ""),
+            "year": art.get("year", ""),
+            "citations": (art.get("cited_by") or {}).get("value") or 0,
+        }
+        for art in res.get("articles", [])
+    ]
+    publications.sort(key=lambda p: p["citations"], reverse=True)
+
+    return {
+        "name": res.get("author", {}).get("name", ""),
+        "citedby": citedby,
+        "hindex": table.get("h_index", 0),
+        "i10index": table.get("i10_index", 0),
+        "cites_per_year": {str(g.get("year")): g.get("citations") for g in res.get("cited_by", {}).get("graph", [])},
+        "publications": publications,
+        "source": "serpapi",
+        "updated": now(),
+    }
+
+
+def fetch_scholar_direct():
+    from scholarly import scholarly
+
+    author = scholarly.search_author_id(SCHOLAR_ID)
+    scholarly.fill(author, sections=["basics", "indices", "counts", "publications"])
 
     citedby = author.get("citedby") or 0
     if citedby <= 0:
@@ -72,8 +112,16 @@ def fetch_scholar():
         "i10index": author.get("i10index", 0),
         "cites_per_year": author.get("cites_per_year", {}),
         "publications": publications,
+        "source": "scholarly",
         "updated": now(),
     }
+
+
+def fetch_scholar():
+    api_key = os.environ.get("SERPAPI_KEY", "").strip()
+    if api_key:
+        return fetch_scholar_serpapi(api_key)
+    return fetch_scholar_direct()
 
 
 def repos_on_homepage():
@@ -112,12 +160,18 @@ def set_output(key, value):
 def main():
     data = load_previous()
 
+    has_key = bool(os.environ.get("SERPAPI_KEY", "").strip())
     scholar_ok = False
     try:
         data.update(fetch_scholar())
         scholar_ok = True
     except Exception as err:
         print(f"Google Scholar fetch failed: {err}", file=sys.stderr)
+        if has_key:
+            print(f"::error::SerpApi could not fetch Google Scholar: {err}")
+        else:
+            print("::warning::Google Scholar blocked this run (no SERPAPI_KEY secret set). "
+                  "Citations kept their previous values; GitHub stars were still updated.")
 
     repos = repos_on_homepage()
     stars = fetch_stars(repos)
@@ -127,7 +181,7 @@ def main():
         data["stars"] = merged
         data["stars_updated"] = now()
 
-    set_output("scholar_ok", str(scholar_ok).lower())
+    set_output("scholar_status", "ok" if scholar_ok else ("error" if has_key else "blocked"))
 
     if not scholar_ok and not stars:
         sys.exit("Nothing could be fetched; keeping the previous data.")
