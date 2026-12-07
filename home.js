@@ -5,6 +5,48 @@
 //   GitHub Action refreshes daily on the google-scholar-stats branch.
 // Every number has a fallback already written in the HTML, so the page still
 // reads correctly if either source is unavailable.
+// About terminal: type the command, then reveal the agent's output line by line
+// the first time the terminal scrolls into view. Without JS, or with reduced
+// motion, everything is simply shown.
+(function () {
+    const term = document.getElementById('about-term');
+    if (!term || !('IntersectionObserver' in window)) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const lines = Array.from(term.querySelectorAll('.tl'));
+    const typed = term.querySelector('.t-typed');
+    const full = typed ? typed.dataset.text : '';
+    term.classList.add('is-animating');
+
+    const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+    async function run() {
+        lines[0].classList.add('on');
+        if (typed) {
+            typed.textContent = '';
+            for (let i = 1; i <= full.length; i += 1) {
+                typed.textContent = full.slice(0, i);
+                await sleep(32);
+            }
+        }
+        await sleep(300);
+        for (let i = 1; i < lines.length; i += 1) {
+            lines[i].classList.add('on');
+            const isAnswerBlock = lines[i].querySelector('.t-key');
+            await sleep(isAnswerBlock ? 120 : 260);
+        }
+        term.classList.remove('is-animating');
+    }
+
+    const io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+            io.disconnect();
+            run();
+        }
+    }, { threshold: 0.35 });
+    io.observe(term);
+})();
+
 // News: show the latest few updates, with a button to expand the rest.
 (function () {
     const timeline = document.getElementById('news-timeline');
