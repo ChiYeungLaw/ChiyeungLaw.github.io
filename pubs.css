@@ -304,6 +304,7 @@
 .pubs-extra { margin-top: 3.2rem; }
 
 .pubs-extra h2 {
+    display: block;
     font-family: 'Playfair Display', Georgia, serif;
     font-size: 1.6rem;
     font-weight: 600;
