@@ -1,5 +1,6 @@
 // Live impact numbers for the homepage.
-// - GitHub stars: fetched in the browser from the GitHub API.
+// - GitHub stars: fetched live in the browser from the GitHub API, with the daily
+//   snapshot in gs_data.json as the fallback.
 // - Google Scholar: read from gs_data.json, which the "Update Google Scholar stats"
 //   GitHub Action refreshes daily on the google-scholar-stats branch.
 // Every number has a fallback already written in the HTML, so the page still
@@ -80,25 +81,33 @@
     const sumStars = () => Object.values(stars).reduce((a, b) => a + b, 0);
     totalEls.forEach((el) => countUp(el, sumStars(), fmtShort));
 
+    // Live GitHub numbers win; the daily snapshot in gs_data.json fills in any
+    // repository the live request could not reach; HTML fallbacks come last.
+    const live = new Set();
+    const applyStars = (repo, n) => {
+        stars[repo] = n;
+        document.querySelectorAll('[data-repo="' + repo + '"]').forEach((el) => {
+            el.textContent = fmtShort(n);
+            reveal(el);
+        });
+    };
+
     const repos = Array.from(new Set(repoEls.map((el) => el.dataset.repo)));
-    Promise.all(repos.map((repo) =>
+    const liveStars = Promise.all(repos.map((repo) =>
         cachedFetch('https://api.github.com/repos/' + repo, 'gh-stars:' + repo, (d) => ({ stars: d.stargazers_count }))
             .then((d) => {
                 if (typeof d.stars !== 'number') return;
-                stars[repo] = d.stars;
-                document.querySelectorAll('[data-repo="' + repo + '"]').forEach((el) => {
-                    el.textContent = fmtShort(d.stars);
-                    reveal(el);
-                });
+                live.add(repo);
+                applyStars(repo, d.stars);
             })
-            .catch(() => { /* keep fallback */ })
-    )).then(() => totalEls.forEach((el) => setValue(el, sumStars(), fmtShort)));
+            .catch(() => { /* fall back to the daily snapshot */ })
+    ));
 
-    // ---------- Google Scholar ----------
+    // ---------- Google Scholar (+ daily star snapshot) ----------
     const gsEls = document.querySelectorAll('[data-gs]');
     gsEls.forEach((el) => countUp(el, Number(el.dataset.fallback), fmtFull));
 
-    cachedFetch(SCHOLAR_JSON, 'gs-data', (d) => d)
+    const snapshot = cachedFetch(SCHOLAR_JSON, 'gs-data', (d) => d)
         .then((d) => {
             gsEls.forEach((el) => {
                 const v = d[el.dataset.gs];
@@ -124,6 +133,14 @@
                     reveal(el);
                 }
             });
+
+            Object.entries(d.stars || {}).forEach(([repo, n]) => {
+                if (!live.has(repo) && typeof n === 'number' && repos.includes(repo)) applyStars(repo, n);
+            });
         })
         .catch(() => { /* keep fallback */ });
+
+    Promise.allSettled([liveStars, snapshot]).then(() => {
+        totalEls.forEach((el) => setValue(el, sumStars(), fmtShort));
+    });
 })();

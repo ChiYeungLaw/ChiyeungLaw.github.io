@@ -22,9 +22,20 @@ jobs:
       - name: Install dependencies
         run: pip install -r google_scholar_crawler/requirements.txt
 
-      - name: Fetch Google Scholar stats
+      - name: Restore the previous stats
+        run: |
+          mkdir -p google_scholar_crawler/results
+          if git fetch --depth=1 origin google-scholar-stats; then
+            git show FETCH_HEAD:gs_data.json > google_scholar_crawler/results/gs_data.json || true
+          else
+            echo "No previous stats yet."
+          fi
+
+      - name: Fetch Google Scholar stats and GitHub stars
+        id: fetch
         env:
           GOOGLE_SCHOLAR_ID: VI8NeJEAAAAJ
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python google_scholar_crawler/main.py
 
       - name: Publish to the google-scholar-stats branch
@@ -34,5 +45,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add gs_data.json
-          git commit -q -m "Update Google Scholar stats"
+          git commit -q -m "Update Google Scholar stats and GitHub stars"
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" google-scholar-stats
+
+      - name: Flag a failed Google Scholar fetch
+        if: steps.fetch.outputs.scholar_ok != 'true'
+        run: |
+          echo "::error::Google Scholar could not be fetched today. Citations kept their previous values; GitHub stars were still updated."
+          exit 1
