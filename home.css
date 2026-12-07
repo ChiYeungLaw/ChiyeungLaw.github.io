@@ -7,7 +7,7 @@
 a.impact-panel {
     display: block;
     margin-top: 1.5rem;
-    padding: 1.1rem 0 0;
+    padding: 1.1rem 0 0.2rem;
     border-top: 1px solid var(--border-color);
     color: var(--text-color);
     text-align: center;
@@ -16,8 +16,6 @@ a.impact-panel {
 a.impact-panel::after { display: none; }
 
 a.impact-panel:hover { color: var(--text-color); }
-
-a.impact-panel:hover .impact-src { color: var(--primary-color); }
 
 .impact-stats {
     display: grid;
@@ -49,13 +47,6 @@ a.impact-panel:hover .impact-src { color: var(--primary-color); }
     letter-spacing: 0.09em;
     color: var(--muted-color);
     margin-top: 0.2rem;
-}
-
-.impact-src {
-    margin-top: 0.8rem;
-    font-size: 0.74rem;
-    color: var(--muted-color);
-    transition: color 0.2s ease;
 }
 
 /* ---------- About ---------- */
