@@ -23,6 +23,10 @@ Plain HTML, CSS and a little vanilla JavaScript: no framework and no build step.
 ├── pubs.css / pubs.js    # Publications styles and filters (pubs.css also styles Contact's header)
 ├── contact.css           # Contact page styles
 ├── images/               # Photo, logos and the share preview card (og-card.jpg)
+├── llms.txt              # Curated index of the site for AI agents (llmstxt.org)
+├── llms-full.txt         # The whole site as plain Markdown, incl. every publication
+├── publications.bib      # BibTeX for every paper (used by the BibTeX buttons)
+├── robots.txt / sitemap.xml
 ├── google_scholar_crawler/
 │   ├── main.py           # Daily Google Scholar + GitHub stars snapshot
 │   └── requirements.txt
@@ -42,6 +46,12 @@ To fetch Google Scholar reliably, add a `SERPAPI_KEY` repository secret (Setting
 variables → Actions). Without it, the workflow tries Google Scholar directly, which often blocks
 GitHub's servers; stars are still updated either way. The workflow runs at most once per UTC day;
 tick **force** on a manual run to fetch again.
+
+## For AI agents
+
+`llms.txt`, `llms-full.txt` and `publications.bib` are generated from the pages, and the pages
+carry schema.org JSON-LD (Person and highlighted projects on Home, one ScholarlyArticle per paper
+on Publications). When you add a paper or change a project, update these files too.
 
 ## Theme
 

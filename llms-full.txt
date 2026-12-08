@@ -1,0 +1,139 @@
+# Ziyang Luo
+
+> Applied Scientist II on the RL Scaling Team at AWS Kiro, working on agentic LLMs: agents that write code, operate computers and use tools, and the reinforcement learning that trains them.
+
+Source: https://chiyeunglaw.github.io/ (this file mirrors the website for language models; the HTML pages are the reference).
+
+## About
+
+- **Now:** Applied Scientist II at [AWS Kiro](https://kiro.dev/), scaling reinforcement learning for coding agents.
+- **Focus:** agentic LLMs: agents that write code, operate computers and use tools, and the RL that trains them.
+- **Before:** Research Scientist, Salesforce AI Research.
+- **Internships:** Microsoft Research, Alibaba, 01.AI.
+- **PhD:** Computer Science, Hong Kong Baptist University (2025).
+- **Contact:** see [https://chiyeunglaw.github.io/contact.html](https://chiyeunglaw.github.io/contact.html); WeChat: chiyeunglaw.
+
+## Experience
+
+- Applied Scientist II, Amazon Web Services (Kiro), RL Scaling Team, Santa Clara, CA. Aug 2026 to present.
+- Research Scientist, Salesforce AI Research, Singapore. Mar 2025 to Jul 2026.
+- Research Intern, 01.AI (Multimodal Foundation Model Team), Singapore. Jul 2024 to Dec 2024.
+- Research Intern, Alibaba, Hangzhou. Feb 2024 to Jun 2024.
+- Research Intern, Microsoft Research, Beijing. Nov 2022 to Jan 2024.
+
+## Education
+
+- Ph.D. in Computer Science, Hong Kong Baptist University, 2021 to 2025. Advisor: Prof. Jing Ma.
+- Visiting Scholar, National University of Singapore, 2024 to 2025. Host: Prof. Mohan Kankanhalli.
+- M.A. in Computational Linguistics, Uppsala University, 2019 to 2021. Advisor: Dr. Artur Kulmizev.
+- B.S. in Information and Computational Science, Sun Yat-sen University, 2015 to 2019.
+
+## Highlighted projects
+
+### Code agents
+
+- **Kiro RL Scaling** (AWS Kiro, 2026 to present; in production): RL post-training for AWS's agentic coding product: reward design, RL algorithms and behavior shaping at frontier scale.
+- **WizardCoder** (creator and first author; Microsoft Research; ICLR 2024): the strongest open-source code LLM at its release, built with Code Evol-Instruct. Core member of WizardLM. [Paper](https://arxiv.org/abs/2306.08568), [Code](https://github.com/nlpxucan/WizardLM), [Model](https://huggingface.co/WizardLM/WizardCoder-15B-V1.0).
+
+### MCP-Universe (benchmark and RL framework for tool-use agents on real MCP servers; shared repository: https://github.com/SalesforceAIResearch/MCP-Universe)
+
+- **MCP-Universe Benchmark** (first author; Salesforce AI Research; 2025): 231 long-horizon tasks on 11 real-world MCP servers; even GPT-5 solves under half. [Paper](https://arxiv.org/abs/2508.14704), [Site](https://mcp-universe.github.io/).
+- **MCP-Universe RL** (first author; Salesforce AI Research; 2026): scalable RL for multi-turn tool-use agents: 2.8x rollout throughput; SWE task success 11% to 43% in 60 GRPO steps; deep research 22% to 52%. [Paper](https://arxiv.org/abs/2608.22167).
+
+### Computer-use agents
+
+- **StateAct and SFR-CUA** (Salesforce AI Research; 2026; SFR-CUA in production): a code-first computer-use agent that acts on program state and calls SFR-CUA, Salesforce's 31B GUI model on par with Claude's computer-use model, only when it needs pixels. OSWorld 2.0: 20.6% to 26.9% at about 9x lower cost. [Paper](https://arxiv.org/abs/2607.22798).
+- **GTA1: GUI Test-time Scaling Agent** (ICLR 2026): test-time scaling with an RL-trained grounding model; state of the art on OSWorld at release. [Paper](https://arxiv.org/abs/2507.05791), [Code](https://github.com/Yan98/GTA1).
+- **ScreenSpot-Pro** (ACM MM 2025): widely used benchmark of 1,581 expert-annotated tasks across 23 professional, high-resolution apps. [Paper](https://arxiv.org/abs/2504.07981), [Leaderboard](https://gui-agent.github.io/grounding-leaderboard/).
+
+### Also contributed to
+
+- **Aria** (01.AI, 2024): multimodal mixture-of-experts model. [Code](https://github.com/rhymes-ai/Aria).
+- **VideoLLaMA 2** (Alibaba, 2024): video LLM. [Paper](https://arxiv.org/abs/2406.07476), [Code](https://github.com/DAMO-NLP-SG/VideoLLaMA2).
+- **Mercury** (Inception Labs, 2025): the first commercial-scale diffusion language model. [Paper](https://arxiv.org/abs/2506.17298).
+
+## Impact (as of December 2026)
+
+- Google Scholar: 5,047 citations, h-index 26 (live numbers: https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en).
+- WizardCoder: 1,284 citations. VideoLLaMA 2: 1,183 citations. ScreenSpot-Pro: 378 citations.
+- GitHub: about 13k stars across the code releases above (WizardLM about 9.5k).
+
+## Service and talks
+
+- Senior Area Chair, Code Models track: ACL 2026; EMNLP 2025, 2026.
+- Area Chair: NeurIPS 2025, 2026.
+- Senior Program Committee: AAAI 2027.
+- Invited talk: Industry Day Speaker, ACM Multimedia Asia 2025.
+- Reviewer: ICLR, ICML, CVPR, ICCV, ECCV, ACL, EMNLP, AAAI, COLM and ACM MM (2022 to 2026).
+
+## Publications
+
+\* equal contribution. BibTeX for every entry: https://chiyeunglaw.github.io/publications.bib
+
+### 2027
+
+- **MemeAegis: Agentic Reasoning over Harmful Associations for Controllable Meme Detoxification**. Gailun Zeng, Hongzhan Lin, Ziyang Luo, Mong-Li Lee, Wynne Hsu. *AAAI 2027*, 2027.
+
+### 2026
+
+- **MCP-Universe RL: A Framework for Training MCP Tool-Use Agents via Reinforcement Learning**. Ziyang Luo, Yan Yang, Xiangru Jian, Ziji Shi, Xiaoqiang Lin, Jun Hao Liew, Silvio Savarese, Junnan Li. *arXiv preprint*, 2026. Scalable RL for multi-turn tool-use agents on veRL and slime: 2.8× rollout throughput; GRPO lifts SWE task success from 11% to 43% in 60 steps. [Paper](https://arxiv.org/abs/2608.22167), [Code](https://github.com/SalesforceAIResearch/MCP-Universe)
+- **StateAct: Program State, before Pixels, for Long-Horizon Computer-Use Agents**. Yan Yang, Xiangru Jian, Ziyang Luo, Zirui Zhao, Yutong Dai, Ziji Shi, Hanshu Yan, Jun Hao Liew, Silvio Savarese, Junnan Li. *arXiv preprint*, 2026. A code-first computer-use agent that acts on program state and calls a GUI subagent (SFR-CUA) only when it needs pixels: OSWorld 2.0 20.6% → 26.9% at about 9× lower cost. [Paper](https://arxiv.org/abs/2607.22798)
+- **EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty**. Yuchen Tian, Ruiyuan Huang, Xuanwu Wang, Jing Ma, Zengfeng Huang, Ziyang Luo, Hongzhan Lin, Da Zheng, Lun Du. *ICLR 2026*, 2026. [Paper](https://arxiv.org/abs/2510.00732)
+- **GTA1: GUI Test-time Scaling Agent**. Yan Yang, Dongxu Li, Yutong Dai, Yuhao Yang, Ziyang Luo, Zirui Zhao, Zhiyuan Hu, Junzhe Huang, Amrita Saha, Zeyuan Chen, Ran Xu, Liyuan Pan, Caiming Xiong, Junnan Li. *ICLR 2026*, 2026. Test-time scaling for computer-use agents with an RL-trained grounding model; state of the art on OSWorld at release. [Paper](https://arxiv.org/abs/2507.05791)
+- **DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs**. Shidong Cao, Hongzhan Lin, Yuxuan Gu, Ziyang Luo, Jing Ma. *ACL 2026*, 2026. [Paper](https://arxiv.org/abs/2601.03559)
+- **From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms**. Jinghao Luo, Yuchen Tian, Chuxue Cao, Ziyang Luo, Hongzhan Lin, Kaixin Li, Chuyi Kong, Ruichao Yang, Jing Ma. *ACL 2026, ICLR 2026 Workshop MemAgents*, 2026. [Paper](https://openreview.net/forum?id=l9Ly41xxPb)
+- **Dialectical Structured Reasoning for Explainable Multimodal Fake News Detection**. Ruichao Yang, Yufan Bian, Wei Gao, Bo-Wen Zhang, Jing Ma, Hongzhan Lin, Ziyang Luo, Xiaobin Zhu, Xu-Cheng Yin. *ACL 2026*, 2026.
+
+### 2025
+
+- **MCP-Universe: Benchmarking Large Language Models with Real-World Model Context Protocol Servers**. Ziyang Luo, Zhiqi Shen, Wenzhuo Yang, Zirui Zhao, Prathyusha Jwalapuram, Amrita Saha, Doyen Sahoo, Silvio Savarese, Caiming Xiong, Junnan Li. *arXiv preprint*, 2025. 231 long-horizon tasks on 11 real-world MCP servers with execution-based evaluation; even GPT-5 completes under half. [Paper](https://arxiv.org/abs/2508.14704), [Code](https://github.com/SalesforceAIResearch/MCP-Universe), [Project](https://mcp-universe.github.io/)
+- **Mercury: Ultra-Fast Language Models Based on Diffusion**. Inception Labs, Samar Khanna, Siddhant Kharbanda, Shufan Li, Harshit Varma, Eric Wang, Sawyer Birnbaum, Ziyang Luo, Yanis Miraoui, Akash Palrecha, Stefano Ermon, Aditya Grover, Volodymyr Kuleshov. *arXiv preprint*, 2025. Ultra-fast language models based on diffusion: the first commercial-scale diffusion language model. [Paper](https://arxiv.org/abs/2506.17298), [Blog](https://www.inceptionlabs.ai/blog)
+- **MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models**. Zixin Chen, Hongzhan Lin, Kaixin Li, Ziyang Luo, Yayue Deng, Jing Ma. *EMNLP 2025*, 2025.
+- **MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique**. Gailun Zeng, Ziyang Luo, Hongzhan Lin, Yuchen Tian, Kaixin Li, Ziyang Gong, Jianxiong Guo, Jing Ma. *EMNLP 2025*, 2025.
+- **Aria-UI: Visual Grounding for GUI Instructions**. Yuhao Yang, Yue Wang, Dongxu Li, Ziyang Luo, Bei Chen, Chao Huang, and Junnan Li. *ACL 2025*, 2025. [Paper](https://arxiv.org/abs/2412.16256)
+- **Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models**. Ziyang Luo, Kaixin Li, Hongzhan Lin, Yuchen Tian, Mohan Kankanhalli, and Jing Ma. *ACL 2025*, 2025. [Paper](https://aclanthology.org/2025.acl-long.14/)
+- **AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Meme Harmfulness**. Zixin Chen, Hongzhan Lin, Kaixin Li, Ziyang Luo, Zhen Ye, Guang Chen, Zhiyong Huang, Jing Ma. *ACL 2025*, 2025. [Paper](https://arxiv.org/pdf/2507.01702)
+- **SHARP: Unlocking Interactive Hallucination via Stance Transfer in Role-Playing Agents**. Chuyi Kong, Ziyang Luo, Hongzhan Lin, Zhiyuan Fan, Yaxin Fan, Yuxi SUN, Jing Ma. *ACL 2025*, 2025. [Paper](https://arxiv.org/pdf/2411.07965)
+- **VideoAutoArena: An Automated Arena for Evaluating Large Multimodal Models in Video Analysis through User Simulation**. Ziyang Luo, Haoning Wu, Dongxu Li, Jing Ma, Mohan Kankanhalli, and Junnan Li. *CVPR 2025*, 2025. [Paper](https://arxiv.org/pdf/2411.13281), [Project](https://videoautoarena.github.io/)
+- **ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use**. Kaixin Li, Ziyang Meng, Hongzhan Lin, Ziyang Luo, Yuchen Tian, Jing Ma, Zhiyong Huang and Tat-Seng Chua. *ACM Multimedia 2025*, 2025. A widely used GUI-grounding benchmark: 1,581 expert-annotated tasks across 23 professional, high-resolution applications. [Paper](https://likaixin2000.github.io/papers/ScreenSpot_Pro.pdf), [Project](https://gui-agent.github.io/grounding-leaderboard/)
+- **ScratchEval: Are GPT-4o Smarter than My Child? Evaluating Large Multimodal Models with Visual Programming Challenges**. Rao Fu, Ziyang Luo, Hongzhan Lin, Zhen Ye, Jing Ma. *NAACL 2025*, 2025. [Paper](https://arxiv.org/abs/2411.18932), [Code](https://github.com/HKBUNLP/ScratchEval)
+- **CodeHalu: Code Hallucinations in LLMs Driven by Execution-based Verification**. Yuchen Tian, Weixiang Yan, Qian Yang, Xuandong Zhao, Qian Chen, Wen Wang, Ziyang Luo, Lei Ma, Dawn Song. *AAAI 2025*, 2025. [Paper](https://arxiv.org/abs/2405.00253), [Code](https://github.com/yuchen814/CodeHalu)
+- **CodeJudge-Eval: Can Large Language Models be Good Judges in Code Understanding?**. Yuwei Zhao*, Ziyang Luo*, Yuchen Tian, Hongzhan Lin, Weixiang Yan, Annan Li, and Jing Ma. *COLING 2025*, 2025. [Paper](https://arxiv.org/abs/2408.10718), [Data](https://huggingface.co/datasets/CodeResearch/CodeJudge-Eval)
+- **EXPLAINHM++: Explainable Harmful Meme Detection with Retrieval-Augmented Debate between Large Multimodal Models**. Hongzhan Lin, Wei Gao, Jing Ma, Yang Deng, Ziyang Luo, Bo Wang, Ruichao Yang, Tat-Seng Chua. *The IEEE Transactions on Knowledge and Data Engineering (TKDE)*, 2025.
+- **GOAT-Bench: Safety Insights to Large Multimodal Models through Meme-Based Social Abuse**. Hongzhan Lin*, Ziyang Luo*, Bo Wang, Ruichao Yang, and Jing Ma. *ACM Transactions on Intelligent Systems and Technology (TIST)*, 2025. [Paper](https://arxiv.org/abs/2401.01523), [Data](https://goatlmm.github.io/)
+- **RepreGuard: Detecting LLM-Generated Text by Revealing Hidden Representation Patterns**. Xin Chen, Junchao Wu, Shu Yang, Runzhe Zhan, Zeyu Wu, Ziyang Luo, Di Wang, Min Yang, Lidia S. Chao, Derek F. Wong. *Transactions of the Association for Computational Linguistics (TACL)*, 2025.
+- **MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models**. Shengkang Wang*, Hongzhan Lin*, Ziyang Luo*, Zhen Ye, Guang Chen, and Jing Ma. *ICLR 2025 Workshop*, 2025. [Paper](https://arxiv.org/pdf/2406.11288), [Data](https://github.com/wskbest/MFC-Bench)
+
+### 2024
+
+- **WizardCoder: Empowering Code Large Language Models with Evol-Instruct**. Ziyang Luo, Can Xu, Pu Zhao, Qingfeng Sun, Xiubo Geng, Wenxiang Hu, Chongyang Tao, Jing Ma, Qingwei Lin, and Daxin Jiang. *ICLR 2024*, 2024. Code LLMs trained with Code Evol-Instruct; the strongest open-source code LLM at its release. [Paper](https://arxiv.org/abs/2306.08568), [Model](https://huggingface.co/WizardLM/WizardCoder-15B-V1.0)
+- **AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation**. Ziyang Luo, Xin Li, Hongzhan Lin, Jing Ma, and Lidong Bing. *EMNLP 2024*, 2024. [Paper](https://arxiv.org/abs/2410.00558)
+- **Towards Low-Resource Harmful Meme Detection with LMM Agents**. Jianzhao Huang, Hongzhan Lin, Ziyan Liu, Ziyang Luo, Guang Chen, and Jing Ma. *EMNLP 2024*, 2024. [Paper](https://aclanthology.org/2024.emnlp-main.136/)
+- **MMCode: Evaluating Multi-Modal Code Large Language Models with Visually Rich Programming Problems**. Kaixin Li, Yuchen Tian, Qisheng Hu, Ziyang Luo, and Jing Ma. *EMNLP 2024*, 2024. [Paper](https://arxiv.org/pdf/2404.09486.pdf), [Data](https://huggingface.co/datasets/likaixin/MMCode)
+- **CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models**. Zixin Chen, Hongzhan Lin, Ziyang Luo, Mingfei Cheng, Jing Ma, and Guang Chen. *ACL 2024*, 2024. [Paper](https://arxiv.org/abs/2405.00390), [Code](https://github.com/Lbotirx/CofiPara)
+- **Towards Explainable Harmful Meme Detection through Multimodal Debate between Large Language Models**. Hongzhan Lin, Ziyang Luo, Wei Gao, Jing Ma, Bo Wang, and Ruichao Yang. *WWW 2024*, 2024. [Paper](https://arxiv.org/abs/2401.13298), [Code](https://github.com/HKBUNLP/ExplainHM-WWW2024)
+
+### 2023
+
+- **LexLIP: Lexicon-Bottlenecked Language-Image Pre-Training for Large-Scale Image-Text Sparse Retrieval**. Ziyang Luo, Pu Zhao, Can Xu, Xiubo Geng, Tao Shen, Chongyang Tao, Jing Ma, Qingwei Lin, and Daxin Jiang. *ICCV 2023*, 2023. [Paper](https://openaccess.thecvf.com/content/ICCV2023/papers/Luo_LexLIP_Lexicon-Bottlenecked_Language-Image_Pre-Training_for_Large-Scale_Image-Text_Sparse_Retrieval_ICCV_2023_paper.pdf), [Code](https://github.com/ChiYeungLaw/LexLIP-ICCV23)
+- **Beneath the Surface: Unveiling Harmful Memes with Multimodal Reasoning Distilled from Large Language Models**. Hongzhan Lin*, Ziyang Luo*, Jing Ma, and Long Chen. *EMNLP 2023*, 2023. [Paper](https://aclanthology.org/2023.findings-emnlp.611/), [Code](https://github.com/HKBUNLP/Mr.Harm-EMNLP2023)
+- **Zero-Shot Rumor Detection with Propagation Structure via Prompt Learning**. Hongzhan Lin, Pengyao Yi, Jing Ma, Haiyun Jiang, Ziyang Luo, Shuming Shi, Ruifang Liu. *AAAI 2023*, 2023. [Paper](https://arxiv.org/abs/2212.01117)
+
+### 2022
+
+- **A Coarse-to-fine Cascaded Evidence-Distillation Neural Network for Explainable Fake News Detection**. Zhiwei Yang, Jing Ma, Hechang Chen, Hongzhan Lin, Ziyang Luo, Yi Chang. *COLING 2022*, 2022. [Paper](https://aclanthology.org/2022.coling-1.230/)
+- **Conditioned Masked Language and Image Modeling for Image-Text Dense Retrieval**. Ziyang Luo, Yadong Xi, Rongsheng Zhang, Gongzheng Li, Zeng Zhao, and Jing Ma. *EMNLP 2022*, 2022. [Paper](https://aclanthology.org/2022.findings-emnlp.10/)
+- **DecBERT: Enhancing the Language Understanding of BERT with Causal Attention Masks**. Ziyang Luo, Yadong Xi, Jing Ma, Zhiwei Yang, Xiaoxi Mao, Changjie Fan, Rongsheng Zhang. *NAACL 2022*, 2022. [Paper](https://aclanthology.org/2022.findings-naacl.89/)
+- **Easy and Efficient Transformer: Scalable Inference Solution for Large NLP Model**. Yadong Xi, Gongzheng Li, Jingzhen Ding, Duan Wang, Ziyang Luo, Rongsheng Zhang, Bai Liu, Changjie Fan, Xiaoxi Mao, Zeng Zhao. *NAACL 2022*, 2022. [Paper](https://aclanthology.org/2022.naacl-industry.8/)
+
+### 2021
+
+- **Positional Artefacts Propagate Through Masked Language Model Embeddings**. Ziyang Luo, Artur Kulmizev, and Xiaoxi Mao. *ACL 2021*, 2021. [Paper](https://aclanthology.org/2021.acl-long.413/)
+- **Smoothing with Fake Label**. Ziyang Luo, Yadong Xi, and Xiaoxi Mao. *CIKM 2021*, 2021. [Paper](/research/Fake_Label_CIKM.pdf)
+- **Gender Bias Hidden Behind Chinese Word Embeddings: The Case of Chinese Adjectives**. Meichun Jiao, Ziyang Luo. *GeBNLP 2021*, 2021. [Paper](https://aclanthology.org/2021.gebnlp-1.2/)
+- **Have Attention Heads in BERT Learned Constituency Grammar?**. Ziyang Luo. *EACL 2021 SRW*, 2021. [Paper](https://aclanthology.org/2021.eacl-srw.2/)
+
+## Theses
+
+- **Evolutionary Data Synthesis for Enhancing Large Language Models in Code Generation**. Ziyang Luo · Supervised by Prof. Jing Ma, Hong Kong Baptist University. *Ph.D. thesis*, 2025. [Thesis](https://scholars.hkbu.edu.hk/ws/portalfiles/portal/154620888/G25THFL-140515T.pdf)
+- **Analyzing the Anisotropy Phenomenon in Transformer-based Masked Language Models**. Ziyang Luo · Supervised by Artur Kulmizev, Uppsala University. *Master's thesis*, 2021. [Thesis](http://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A1565827&dswid=61)

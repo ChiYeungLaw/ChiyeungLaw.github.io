@@ -255,6 +255,43 @@
     background: var(--card-bg);
 }
 
+.pub-foot .pub-bib {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.24rem 0.65rem;
+    border: 1px dashed var(--border-color);
+    border-radius: 7px;
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--muted-color);
+    background: none;
+    cursor: pointer;
+}
+
+.pub-foot .pub-bib:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.pub-foot .pub-bib.done {
+    border-style: solid;
+    color: #067647;
+    border-color: rgba(6, 118, 71, 0.35);
+}
+
+[data-theme="dark"] .pub-foot .pub-bib.done {
+    color: #4ade80;
+    border-color: rgba(74, 222, 128, 0.35);
+}
+
+.pubs-head-links {
+    display: flex;
+    gap: 1.2rem;
+    align-items: baseline;
+}
+
 .pub-foot a:hover {
     border-color: var(--primary-color);
     color: var(--primary-color);

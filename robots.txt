@@ -1,0 +1,7 @@
+# All crawlers and AI agents are welcome.
+# A curated index for language models is at /llms.txt, and a full Markdown version at /llms-full.txt.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://chiyeunglaw.github.io/sitemap.xml

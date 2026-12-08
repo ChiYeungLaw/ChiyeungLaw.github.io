@@ -41,3 +41,37 @@
 
     apply();
 })();
+
+// BibTeX: copy one entry from publications.bib to the clipboard.
+(function () {
+    const buttons = Array.from(document.querySelectorAll('.pub-bib'));
+    if (!buttons.length) return;
+    let entries = null;
+
+    async function load() {
+        if (entries) return entries;
+        const text = await fetch('publications.bib').then((r) => r.text());
+        entries = {};
+        text.split(/\n(?=@)/).forEach((chunk) => {
+            const m = chunk.match(/^@\w+\{([^,]+),/);
+            if (m) entries[m[1]] = chunk.trim();
+        });
+        return entries;
+    }
+
+    buttons.forEach((btn) => btn.addEventListener('click', async () => {
+        const label = btn.lastChild;
+        try {
+            const all = await load();
+            const entry = all[btn.dataset.bibkey];
+            if (!entry) throw new Error('missing');
+            await navigator.clipboard.writeText(entry);
+            label.textContent = 'Copied';
+            btn.classList.add('done');
+        } catch (e) {
+            window.open('publications.bib', '_blank');
+            return;
+        }
+        setTimeout(() => { label.textContent = 'BibTeX'; btn.classList.remove('done'); }, 1600);
+    }));
+})();

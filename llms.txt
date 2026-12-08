@@ -1,0 +1,39 @@
+# Ziyang Luo
+
+> Applied Scientist II on the RL Scaling Team at AWS Kiro, working on agentic LLMs: agents that write code, operate computers and use tools, and the reinforcement learning that trains them. Creator of WizardCoder; first author of MCP-Universe and MCP-Universe RL; co-developed StateAct and SFR-CUA.
+
+- Current role: Applied Scientist II, AWS Kiro (RL Scaling Team), since Aug 2026
+- Previously: Research Scientist at Salesforce AI Research (2025-2026); research intern at Microsoft Research, Alibaba and 01.AI
+- PhD in Computer Science, Hong Kong Baptist University (2025)
+- Name variants: Ziyang Luo; GitHub ChiYeungLaw; X @ChiYeung_Law
+
+## Pages
+
+- [Home](https://chiyeunglaw.github.io/): about, highlighted projects, news, service and talks
+- [Publications](https://chiyeunglaw.github.io/research.html): all papers with venues, authors and links; filters by topic
+- [Contact](https://chiyeunglaw.github.io/contact.html): email, WeChat and profiles
+- [Full text for language models](https://chiyeunglaw.github.io/llms-full.txt): everything on this site in plain Markdown, including the complete publication list
+
+## Highlighted projects
+
+- [Kiro](https://kiro.dev/): AWS's agentic coding product; Ziyang works on RL post-training (SWE RL) for its coding agent
+- [WizardCoder](https://arxiv.org/abs/2306.08568): creator and first author (ICLR 2024); the strongest open-source code LLM at its release, trained with Code Evol-Instruct
+- [MCP-Universe](https://arxiv.org/abs/2508.14704): first author; benchmark of 231 long-horizon tasks on 11 real-world MCP servers ([code](https://github.com/SalesforceAIResearch/MCP-Universe), [site](https://mcp-universe.github.io/))
+- [MCP-Universe RL](https://arxiv.org/abs/2608.22167): first author; framework for scalable RL training of multi-turn tool-use agents
+- [StateAct](https://arxiv.org/abs/2607.22798): code-first computer-use agent; its GUI subagent is SFR-CUA, Salesforce's 31B computer-use model
+- [GTA1](https://arxiv.org/abs/2507.05791): GUI test-time scaling agent (ICLR 2026)
+- [ScreenSpot-Pro](https://arxiv.org/abs/2504.07981): GUI grounding benchmark for professional high-resolution software (ACM MM 2025)
+
+## Profiles
+
+- [Google Scholar](https://scholar.google.com/citations?user=VI8NeJEAAAAJ&hl=en)
+- [GitHub](https://github.com/ChiYeungLaw)
+- [X](https://x.com/ChiYeung_Law)
+- [LinkedIn](https://www.linkedin.com/in/ziyang-luo-681a17192/)
+
+## Optional
+
+- [Publications as BibTeX](https://chiyeunglaw.github.io/publications.bib): one entry per paper
+- [VideoLLaMA 2](https://arxiv.org/abs/2406.07476): contributed at Alibaba; open-source video LLM
+- [Aria](https://github.com/rhymes-ai/Aria): contributed during the 01.AI internship; multimodal mixture-of-experts model
+- [Mercury](https://arxiv.org/abs/2506.17298): co-author; the first commercial-scale diffusion language model
