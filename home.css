@@ -548,6 +548,116 @@ a.t-link:hover { color: #bfdbfe; text-decoration-color: currentColor; }
     .t-cursor { animation: none; }
 }
 
+/* ---------- Profile card: location, email, expertise ---------- */
+.subtitle.location {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.92rem;
+}
+
+.subtitle.location svg { width: 14px; height: 14px; }
+
+a.social-link.social-email {
+    color: #fff;
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+[data-theme="dark"] a.social-link.social-email { color: #0b1120; }
+
+a.social-link.social-email:hover { color: #fff; filter: brightness(1.08); }
+
+[data-theme="dark"] a.social-link.social-email:hover { color: #0b1120; }
+
+.expertise {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.35rem;
+    margin-top: 1.2rem;
+}
+
+.expertise li {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.02em;
+    padding: 0.18rem 0.55rem;
+    border-radius: 6px;
+    color: var(--primary-color);
+    background: color-mix(in srgb, var(--primary-color) 9%, transparent);
+    border: 1px solid color-mix(in srgb, var(--primary-color) 22%, transparent);
+}
+
+/* ---------- Experience & Education ---------- */
+.xp-list {
+    list-style: none;
+    margin-top: 0.6rem;
+}
+
+.xp {
+    display: grid;
+    grid-template-columns: 36px 1fr auto;
+    align-items: center;
+    gap: 0 0.9rem;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.xp:last-child { border-bottom: none; }
+
+.xp-logo {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    border: 1px solid var(--border-color);
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.xp-logo img,
+.xp-logo svg { max-width: 72%; max-height: 72%; }
+
+.xp-mono {
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    font-weight: 600;
+    color: #1a365d;
+}
+
+.xp-role {
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.xp-org {
+    font-size: 0.88rem;
+    color: var(--muted-color);
+    line-height: 1.45;
+}
+
+.xp-date {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    color: var(--muted-color);
+    white-space: nowrap;
+    padding-left: 0.5rem;
+}
+
+.xp-sub {
+    margin-top: 1.4rem;
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted-color);
+}
+
 @media (max-width: 560px) {
     .tiles { grid-template-columns: 1fr; }
 }
@@ -558,6 +668,8 @@ a.t-link:hover { color: #bfdbfe; text-decoration-color: currentColor; }
     .theme-head p { flex-basis: 100%; }
     .theme-head p::before { content: none; }
     .service-row { grid-template-columns: 1fr; }
+    .xp { grid-template-columns: 36px 1fr; }
+    .xp-date { grid-column: 2; padding-left: 0; margin-top: 0.15rem; }
     .term-body { font-size: 0.74rem; line-height: 1.7; padding: 0.85rem 0.9rem; }
     .term-body .tl { grid-template-columns: 9ch 1fr; column-gap: 0.6ch; }
     .term-body .t-key { padding-left: 1ch; }

@@ -3,6 +3,9 @@
 > Applied Scientist II on the RL Scaling Team at AWS Kiro, working on agentic LLMs: agents that write code, operate computers and use tools, and the reinforcement learning that trains them. Creator of WizardCoder; first author of MCP-Universe and MCP-Universe RL; co-developed StateAct and SFR-CUA.
 
 - Current role: Applied Scientist II, AWS Kiro (RL Scaling Team), since Aug 2026
+- Location: Santa Clara, CA (Bay Area)
+- Expertise: LLM post-training; Reinforcement learning at scale (GRPO, async RL); Coding and SWE agents; Computer-use agents; Tool use and MCP; Agent benchmarks and evaluation; Code LLMs; Multimodal LLMs
+- Email: chiyeunglaw1@gmail.com
 - Previously: Research Scientist at Salesforce AI Research (2025-2026); research intern at Microsoft Research, Alibaba and 01.AI
 - PhD in Computer Science, Hong Kong Baptist University (2025)
 - Name variants: Ziyang Luo; GitHub ChiYeungLaw; X @ChiYeung_Law

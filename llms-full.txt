@@ -11,6 +11,9 @@ Source: https://chiyeunglaw.github.io/ (this file mirrors the website for langua
 - **Before:** Research Scientist, Salesforce AI Research.
 - **Internships:** Microsoft Research, Alibaba, 01.AI.
 - **PhD:** Computer Science, Hong Kong Baptist University (2025).
+- **Location:** Santa Clara, CA (Bay Area).
+- **Expertise:** LLM post-training; Reinforcement learning at scale (GRPO, async RL); Coding and SWE agents; Computer-use agents; Tool use and MCP; Agent benchmarks and evaluation; Code LLMs; Multimodal LLMs.
+- **Email:** chiyeunglaw1@gmail.com.
 - **Contact:** see [https://chiyeunglaw.github.io/contact.html](https://chiyeunglaw.github.io/contact.html); WeChat: chiyeunglaw.
 
 ## Experience
