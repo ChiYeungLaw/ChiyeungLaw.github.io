@@ -42,36 +42,61 @@
     apply();
 })();
 
-// BibTeX: copy one entry from publications.bib to the clipboard.
+// BibTeX: copy this paper's entry (stored on its button) to the clipboard.
+// It copies synchronously inside the click, so it also works in Safari and
+// when the page is opened as a local file. If copying is blocked, the entry
+// is shown in a small box to copy by hand.
 (function () {
     const buttons = Array.from(document.querySelectorAll('.pub-bib'));
     if (!buttons.length) return;
-    let entries = null;
 
-    async function load() {
-        if (entries) return entries;
-        const text = await fetch('publications.bib').then((r) => r.text());
-        entries = {};
-        text.split(/\n(?=@)/).forEach((chunk) => {
-            const m = chunk.match(/^@\w+\{([^,]+),/);
-            if (m) entries[m[1]] = chunk.trim();
-        });
-        return entries;
+    function legacyCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:-1000px;opacity:0';
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        ta.remove();
+        return ok;
     }
 
-    buttons.forEach((btn) => btn.addEventListener('click', async () => {
-        const label = btn.lastChild;
-        try {
-            const all = await load();
-            const entry = all[btn.dataset.bibkey];
-            if (!entry) throw new Error('missing');
-            await navigator.clipboard.writeText(entry);
-            label.textContent = 'Copied';
-            btn.classList.add('done');
-        } catch (e) {
-            window.open('publications.bib', '_blank');
-            return;
+    function showBox(btn, text) {
+        let box = btn.parentElement.querySelector('.bib-box');
+        if (!box) {
+            box = document.createElement('textarea');
+            box.className = 'bib-box';
+            box.readOnly = true;
+            box.rows = Math.min(14, text.split('\n').length + 3);
+            btn.parentElement.appendChild(box);
         }
+        box.value = text;
+        box.focus();
+        box.select();
+        box.scrollTop = 0;
+    }
+
+    function done(btn) {
+        const label = btn.lastChild;
+        label.textContent = 'Copied';
+        btn.classList.add('done');
         setTimeout(() => { label.textContent = 'BibTeX'; btn.classList.remove('done'); }, 1600);
+    }
+
+    buttons.forEach((btn) => btn.addEventListener('click', () => {
+        const text = btn.dataset.bib || '';
+        if (!text) return;
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(
+                () => done(btn),
+                () => (legacyCopy(text) ? done(btn) : showBox(btn, text))
+            );
+        } else if (legacyCopy(text)) {
+            done(btn);
+        } else {
+            showBox(btn, text);
+        }
     }));
 })();
