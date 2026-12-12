@@ -1,0 +1,296 @@
+{
+  "name": "Ziyang Luo",
+  "citedby": 5077,
+  "hindex": 26,
+  "i10index": 35,
+  "cites_per_year": {
+    "2022": 35,
+    "2023": 143,
+    "2024": 706,
+    "2025": 1631,
+    "2026": 2533
+  },
+  "publications": [
+    {
+      "title": "WizardCoder: Empowering Code Large Language Models with Evol-Instruct",
+      "year": "2023",
+      "citations": 1288
+    },
+    {
+      "title": "VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs",
+      "year": "2024",
+      "citations": 1193
+    },
+    {
+      "title": "ScreenSpot-Pro: GUI Grounding for Professional High-Resolution Computer Use",
+      "year": "2025",
+      "citations": 385
+    },
+    {
+      "title": "Aria-UI: Visual Grounding for GUI Instructions",
+      "year": "2024",
+      "citations": 188
+    },
+    {
+      "title": "Towards Explainable Harmful Meme Detection through Multimodal Debate between Large Language Models",
+      "year": "2024",
+      "citations": 166
+    },
+    {
+      "title": "Mcp-universe: Benchmarking large language models with real-world model context protocol servers",
+      "year": "2025",
+      "citations": 145
+    },
+    {
+      "title": "Gta1: Gui test-time scaling agent",
+      "year": "2026",
+      "citations": 143
+    },
+    {
+      "title": "Zero-shot rumor detection with propagation structure via prompt learning",
+      "year": "2023",
+      "citations": 131
+    },
+    {
+      "title": "CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification",
+      "year": "2024",
+      "citations": 125
+    },
+    {
+      "title": "Mercury: Ultra-fast language models based on diffusion",
+      "year": "2025",
+      "citations": 106
+    },
+    {
+      "title": "A Coarse-to-fine Cascaded Evidence-Distillation Neural Network for Explainable Fake News Detection",
+      "year": "2022",
+      "citations": 95
+    },
+    {
+      "title": "Goat-bench: Safety insights to large multimodal models through meme-based social abuse",
+      "year": "2025",
+      "citations": 90
+    },
+    {
+      "title": "Beneath the Surface: Unveiling Harmful Memes with Multimodal Reasoning Distilled from Large Language Models",
+      "year": "2023",
+      "citations": 87
+    },
+    {
+      "title": "Mmcode: Evaluating multi-modal code large language models with visually rich programming problems",
+      "year": "2024",
+      "citations": 84
+    },
+    {
+      "title": "Augmented large language models with parametric knowledge guiding",
+      "year": "2023",
+      "citations": 81
+    },
+    {
+      "title": "CofiPara: A Coarse-to-fine Paradigm for Multimodal Sarcasm Target Identification with Large Multimodal Models",
+      "year": "2024",
+      "citations": 70
+    },
+    {
+      "title": "I-tuning: Tuning frozen language models with image for lightweight image captioning",
+      "year": "2023",
+      "citations": 65
+    },
+    {
+      "title": "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms",
+      "year": "2026",
+      "citations": 61
+    },
+    {
+      "title": "Lexlip: Lexicon-bottlenecked language-image pre-training for large-scale image-text sparse retrieval",
+      "year": "2023",
+      "citations": 59
+    },
+    {
+      "title": "CodeJudge-Eval: Can Large Language Models be Good Judges in Code Understanding?",
+      "year": "2024",
+      "citations": 58
+    },
+    {
+      "title": "Positional artefacts propagate through masked language model embeddings",
+      "year": "2021",
+      "citations": 58
+    },
+    {
+      "title": "Vc-gpt: Visual conditioned gpt for end-to-end generative vision-and-language pre-training",
+      "year": "2022",
+      "citations": 56
+    },
+    {
+      "title": "Towards Low-Resource Harmful Meme Detection with LMM Agents",
+      "year": "2024",
+      "citations": 47
+    },
+    {
+      "title": "MFC-Bench: Benchmarking Multimodal Fact-Checking with Large Vision-Language Models",
+      "year": "2024",
+      "citations": 42
+    },
+    {
+      "title": "RepreGuard: Detecting LLM-Generated Text by Revealing Hidden Representation Patterns",
+      "year": "2025",
+      "citations": 31
+    },
+    {
+      "title": "VideoAutoArena: An Automated Arena for Evaluating Large Multimodal Models in Video Analysis through User Simulation",
+      "year": "2024",
+      "citations": 26
+    },
+    {
+      "title": "Aurora-M: Open Source Continual Pre-training for Multilingual Language and Code",
+      "year": "2025",
+      "citations": 22
+    },
+    {
+      "title": "Gender bias hidden behind Chinese word embeddings: The case of Chinese adjectives",
+      "year": "2021",
+      "citations": 21
+    },
+    {
+      "title": "Easy and efficient transformer: Scalable inference solution for large NLP model",
+      "year": "2021",
+      "citations": 21
+    },
+    {
+      "title": "Toward recursive self-improvement in physical AI",
+      "year": "2026",
+      "citations": 11
+    },
+    {
+      "title": "DecBERT: Enhancing the Language Understanding of BERT with Causal Attention Masks",
+      "year": "2022",
+      "citations": 11
+    },
+    {
+      "title": "Have Attention heads in BERT learned constituency grammar?",
+      "year": "2021",
+      "citations": 11
+    },
+    {
+      "title": "Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models",
+      "year": "2025",
+      "citations": 10
+    },
+    {
+      "title": "SHARP: Unlocking Interactive Hallucination via Stance Transfer in Role-Playing LLMs",
+      "year": "2024",
+      "citations": 10
+    },
+    {
+      "title": "Conditioned masked language and image modeling for image-text dense retrieval",
+      "year": "2022",
+      "citations": 10
+    },
+    {
+      "title": "EvolProver: Advancing Automated Theorem Proving by Evolving Formalized Problems via Symmetry and Difficulty",
+      "year": "2026",
+      "citations": 9
+    },
+    {
+      "title": "ExplainHM++: Explainable Harmful Meme Detection With Retrieval-Augmented Debate Between Large Multimodal Models",
+      "year": "2025",
+      "citations": 9
+    },
+    {
+      "title": "DiffCoT: Diffusion-styled Chain-of-Thought Reasoning in LLMs",
+      "year": "2026",
+      "citations": 8
+    },
+    {
+      "title": "ScratchEval: Are GPT-4o Smarter than My Child? Evaluating Large Multimodal Models with Visual Programming Challenges",
+      "year": "2024",
+      "citations": 8
+    },
+    {
+      "title": "AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness",
+      "year": "2025",
+      "citations": 7
+    },
+    {
+      "title": "Towards Comprehensive Stage-wise Benchmarking of Large Language Models in Fact-Checking",
+      "year": "2026",
+      "citations": 4
+    },
+    {
+      "title": "MemeArena: Automating Context-Aware Unbiased Evaluation of Harmfulness Understanding for Multimodal Large Language Models",
+      "year": "2025",
+      "citations": 4
+    },
+    {
+      "title": "AMR-Evol: Adaptive Modular Response Evolution Elicits Better Knowledge Distillation for Large Language Models in Code Generation",
+      "year": "2024",
+      "citations": 4
+    },
+    {
+      "title": "Smoothing with fake label",
+      "year": "2021",
+      "citations": 4
+    },
+    {
+      "title": "StateAct: Program State, before Pixels, for Long-Horizon Computer-Use Agents",
+      "year": "2026",
+      "citations": 3
+    },
+    {
+      "title": "From Evidence to Action: How Tool-Using Agents Fail",
+      "year": "2026",
+      "citations": 2
+    },
+    {
+      "title": "Probabilistic Concept Graph Reasoning for Multimodal Misinformation Detection",
+      "year": "2026",
+      "citations": 2
+    },
+    {
+      "title": "MM-CRITIC: A Holistic Evaluation of Large Multimodal Models as Multimodal Critique",
+      "year": "2025",
+      "citations": 2
+    },
+    {
+      "title": "AmbiGraph-Eval: Can LLMs Effectively Handle Ambiguous Graph Queries?",
+      "year": "2025",
+      "citations": 2
+    },
+    {
+      "title": "When the World Is the Test Suite: Agentic Intelligence for the Physical World",
+      "year": "2026",
+      "citations": 1
+    },
+    {
+      "title": "Dialectical Structured Reasoning for Explainable Multimodal Fake News Detection",
+      "year": "2026",
+      "citations": 1
+    },
+    {
+      "title": "Calibration, Not Answer Selection: Distilling Internal Confidence in Reasoning Models",
+      "year": "2026",
+      "citations": 0
+    },
+    {
+      "title": "MCP-Universe RL: A Framework for Training MCP Tool-Use Agents via Reinforcement Learning",
+      "year": "2026",
+      "citations": 0
+    },
+    {
+      "title": "Evolutionary Data Synthesis for Enhancing Large Language Models in Code Generation",
+      "year": "2025",
+      "citations": 0
+    }
+  ],
+  "source": "serpapi",
+  "updated": "2026-12-12T03:29:39+00:00",
+  "stars": {
+    "DAMO-NLP-SG/VideoLLaMA2": 1311,
+    "SalesforceAIResearch/MCP-Universe": 606,
+    "Yan98/GTA1": 131,
+    "likaixin2000/ScreenSpot-Pro-GUI-Grounding": 396,
+    "nlpxucan/WizardLM": 9472,
+    "rhymes-ai/Aria": 1088
+  },
+  "stars_updated": "2026-12-12T03:29:42+00:00"
+}
