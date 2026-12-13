@@ -38,7 +38,7 @@ Source: https://chiyeunglaw.github.io/ (this file mirrors the website for langua
 - **Kiro RL Scaling** (AWS Kiro, 2026 to present; in production): RL post-training for AWS's agentic coding product: reward design, RL algorithms and behavior shaping at frontier scale.
 - **WizardCoder** (creator and first author; Microsoft Research; ICLR 2024): the strongest open-source code LLM at its release, built with Code Evol-Instruct. Core member of WizardLM. [Paper](https://arxiv.org/abs/2306.08568), [Code](https://github.com/nlpxucan/WizardLM), [Model](https://huggingface.co/WizardLM/WizardCoder-15B-V1.0).
 
-### MCP-Universe (benchmark and RL framework for tool-use agents on real MCP servers; shared repository: https://github.com/SalesforceAIResearch/MCP-Universe)
+### Tool-use agents (MCP-Universe: benchmark and RL framework on real MCP servers; shared repository: https://github.com/SalesforceAIResearch/MCP-Universe)
 
 - **MCP-Universe Benchmark** (first author; Salesforce AI Research; 2025): 231 long-horizon tasks on 11 real-world MCP servers; even GPT-5 solves under half. [Paper](https://arxiv.org/abs/2508.14704), [Site](https://mcp-universe.github.io/).
 - **MCP-Universe RL** (first author; Salesforce AI Research; 2026): scalable RL for multi-turn tool-use agents: 2.8x rollout throughput; SWE task success 11% to 43% in 60 GRPO steps; deep research 22% to 52%. [Paper](https://arxiv.org/abs/2608.22167).
